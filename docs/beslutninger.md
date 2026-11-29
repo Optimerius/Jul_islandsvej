@@ -34,3 +34,7 @@ Ejeren bekræfter, at kameraet får strøm fra LAN/PoE og ikke via kabelrækken.
 ## Ændringer
 
 Registrér væsentlige ændringer her med dato og konsekvens for økonomi, tid og design. Undgå at beskrive ideer som udførte beslutninger.
+
+## Præcisering 29.11.2026
+
+Carporten har ingen fritstående stolper. Venstre side er murstensvæg (2,80 m), højre side er carportens træbeklædning (2,20 m). Begge får lodret granguirlande med varmhvid lyskæde, fastgjort mod underlaget. Monteringsmetode og beslag afklares før køb.
