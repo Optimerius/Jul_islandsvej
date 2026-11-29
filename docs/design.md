@@ -9,7 +9,7 @@
 
 ## Reference for 2026
 
-**Præciseret 29.11.2026:** Facaden bruger **Sirius Easy-Line Connect Istapper 3 x 5 m** i varmt hvidt, og carporten bruger **almindelig Sirius Easy-Line Istapper 4,5 m** i varmt hvidt. Serierne er ikke elektrisk kompatible og kan have mindre forskelle i farvetone og nedhæng. Både langs husets **lange 15 m tagrende** og **carportens ca. 3,9 m forkant** skal der være **istaplys i varm hvid**, samme tydelige nedhængende 30/40/60/70 cm-rytme begge steder. Ikke Top-Line Iskrystal og ikke almindelig glat Easy-Line-lyskæde. Omkring carportåbningen og ved hoveddøren: kunstige granguirlander med varmhvide lyskæder.
+**Præciseret 29.11.2026:** Facaden bruger **Sirius Easy-Line Connect Istapper 3 x 5 m** i varmt hvidt, og carporten bruger **almindelig Sirius Easy-Line Istapper 4,5 m** i varmt hvidt. Serierne er ikke elektrisk kompatible og kan have mindre forskelle i farvetone og nedhæng. Både langs husets **lange 15 m tagrende** og **carportens ca. 3,9 m forkant** skal der være **istaplys i varm hvid**, samme tydelige nedhængende 30/40/60/70 cm-rytme begge steder. Ikke Top-Line Iskrystal og ikke almindelig glat Easy-Line-lyskæde. På venstre murstensvæg (2,80 m) og højre træbeklædning (2,20 m) ved carportåbningen samt ved hoveddøren: kunstige granguirlander med varmhvide lyskæder. Ingen stolper; guirlanderne følger underlaget lodret.
 
 ### Det må ikke optræde på 2026-visualiseringer eller indkøbslister
 
