@@ -2,7 +2,7 @@
 
 Et flerårigt projekt for julebelysning af hus, carport og have, styret via Home Assistant (HA).
 
-**Status pr. 29. november 2026:** Opmåling og revideret indkøbsshortlist. Fælles tænd/sluk med **ét smart-stik** er valgt som 2026-design. Den eksisterende ledningsrække under udhænget ønskes genbrugt, men skal kontrolleres for el-sikkerhed før brug. Kamera har separat PoE-forsyning og påvirkes ikke. **Sirius Easy-Line Istapper er nu valgt til både facade og carportforkant. 15 m tagrende er nu løst med 3 x 5 m Easy-Line Connect og korrekt startsæt. Carporten bruger almindelig 4,5 m Easy-Line Istapper, men den ekstra 0,55-0,60 m og el-sikkerhed skal stadig afklares.** Ingen indkøb, montering eller HA-integration er registreret som gennemført.
+**Status pr. 29. november 2026:** Opmåling og revideret indkøbsshortlist. Fælles tænd/sluk med **ét smart-stik** er valgt som 2026-design. Den eksisterende ledningsrække under udhænget ønskes genbrugt, men skal kontrolleres for el-sikkerhed før brug. Kamera har separat PoE-forsyning og påvirkes ikke. **Sirius Easy-Line Istapper er nu valgt til både facade og carportforkant. 15 m tagrende er nu løst med 3 x 5 m Easy-Line Connect og korrekt startsæt. Carporten bruger almindelig 4,5 m Easy-Line Istapper, men den ekstra 0,55-0,60 m og el-sikkerhed skal stadig afklares.** Carporten har ingen stolper: venstre lodrette side er murstensvæg (2,80 m), højre er træbeklædning (2,20 m). Guirlander monteres langs underlaget. Ingen indkøb, montering eller HA-integration er registreret som gennemført.
 
 ## Målet
 
