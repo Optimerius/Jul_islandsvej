@@ -14,6 +14,10 @@ Dette er en **plan**, ikke en udført elinstallation eller en elektrikers projek
 | D: Plantede juletræer | Tidligst 2027 | Afklares | Varmhvide lavvoltkæder | Egen styring |
 | E: Vinduer og evt. egen flisekant | Tidligst 2028 | Indendørs udtag / afklares | Stjerner / evt. lavvoltbelysning | Uafhængige zoner |
 
+## Skift af lysdesign 29.11.2026
+
+Valgt visuelt udtryk: **Sirius Easy-Line Istapper, varm hvid** på hele facadens tagrende og carportens forkant. Standardprodukterne er faste længder **9 m og 4,5 m** med egne transformere og 5 m tilledninger og kan **ikke** udbygges/afkortes. Foreløbig 2 x 9 m + 1 x 4,5 m giver **3,0 m facadeoverskud og 0,55-0,60 m carportoverskud**; **købsblokering** indtil pæn længdeføring er bevist. Alternativ facade: **Easy-Line Connect Istapper** i kompatible 5 m moduler til præcis 15 m, men anden produktserie, varm hvid og transformer må verificeres særskilt. Tidligere specifikationer med Top-Line Iskrystal og 3,9 m Easy-Line på forkanten er **historiske og ikke gældende valg**. Se [indkøbsliste](indkoeb-2026.md).
+
 ## Opmåling før indkøb
 
 - **Facadens tagrende: 15,00 m (målt og oplyst af bruger, 20.11.2026).** Dette erstatter det tidligere usikre estimat på ca. 16 m bygningslængde og 17-18 m istaplys. Vælg **præcis 15 m lysende længde**, hvis muligt, eller kompatible moduler, der dækker strækningen uden uønsket overlængde. Kontrollér afslutninger, udhæng og forsyningskablets placering før bestilling.
