@@ -4,6 +4,13 @@ Dato for grundbudget: 2026-11-01. Konkret produktshortlist opdateret 2026-11-20.
 
 ## 2026, loft 2.500 kr.
 
+**Designændring 29.11.2026:** Sirius Easy-Line Istapper i varm hvid erstatter Top-Line Iskrystal og almindelig 3,9 m Easy-Line på **både tagrende og carportforkant**. De tidligere varebeløb og totalen nedenfor er nu **historiske og må ikke bruges som bestillingsbudget**.
+
+**Foreløbig ny lyskurv:** 2 x 9 m Easy-Line Istapper (2 x 229 = 458 kr.) til facadens 15 m og 1 x 4,5 m Easy-Line Istapper (129 kr.) til carportens 3,90-3,95 m: **587 kr. før fragt**. **Problemet er 3 m overlængde ved facade og ca. 0,55-0,60 m ved carport, da kæderne ikke kan afkortes og ikke er sammenkoblingsbare.** En anden Sirius-serie, Easy-Line Connect Istapper, kan potentielt danne præcis 15 m via 3 x 5 m moduler, men startsæt og pris skal verificeres, og model/lystone godkendes. **Ny total inkl. fragt afventer konkret løst længdeplan.**
+
+Øvrige tidligere rammer til guirlander og 1 NOUS A6Z bibeholdes som budgetskøn, ikke aktuelle tilbud.
+
+
 **Valgt princip 23.11.2026:** Ejeren ønsker at genbruge den eksisterende fælles kabelrække under udhænget, muligvis fødet via én løs stikprop. Hvis den er dokumenteret sikker og forsyner alle relevante lys, skal **ét** udendørs Zigbee-smart-stik bruges til fælles styring. Tidligere budget på 2.483,75 kr. er **gammel 2-stik-reference**, ikke endeligt budget. I den nye plan bortfalder den planlagte separate 4-vejs fordeling til 149 kr. og behovet reduceres til ét smart-stik. Udskiftning af den eksisterende kabelkæde kan dog koste mere end besparelsen. Én-stik-pris er ikke fastsat, da produkt, Type K/Schuko-adapter, IP-forhold og om den eksisterende kabelføring bør erstattes endnu er uafklaret. Sæt ikke forventede besparelser ind, før det er afklaret. Se [strømfordelingsplan](stroemfordeling-2026.md).
 
 
