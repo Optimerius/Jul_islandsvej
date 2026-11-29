@@ -14,7 +14,10 @@
 - [ ] Pak alle kæder ud, læg dem på jorden og test hele længden.
 - [ ] Bekræft ens farvetone og eventuelle fabriksindstillinger efter strømafbrydelse.
 - [ ] Montér aftagelige beslag på tilladt og sikker måde.
-- [ ] Monter facetens istapper og derefter carportens forkant/guirlander.
+- [ ] Monter facadens istapper og derefter carportens forkant/guirlander.
+- [ ] Venstre side (2,80 m): fastgør guirlanden mod murstensvæggen; undersøg egnede udendørs beslag uden permanente borehuller først.
+- [ ] Højre side (2,20 m): fastgør guirlanden mod træbeklædningen, fx med diskrete korrosionsbestandige skruekroge, hvis underlaget egner sig.
+- [ ] Kontrollér fastgørelsespunkter, vindbelastning og kabelaflastning. Lyskæder vikles om guirlanderne, ikke om stolper. Afklar 10 cm forskel på venstre 2,7 m guirlande og 50 cm overskud på højre.
 - [ ] Før ledninger langs beskyttet rute uden klem-/snublefare.
 - [ ] Placér transformere og stik beskyttet og i henhold til producentens anvisninger.
 - [ ] Par og navngiv smart-stik i HA.
