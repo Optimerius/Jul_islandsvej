@@ -6,7 +6,7 @@
 
 - **Facade:** 15,00 m tagrende dækkes **præcist** af 3 x 5,00 m **Sirius Easy-Line Connect Istapper**. Ét tilhørende Connect-startsæt giver transformer og 5 m forsyningsledning. Ingen afkortning, sammenkobling er godkendt i Connect-serien.
 - **Carportforkant:** 3,90 m, mulig skrålængde 3,95 m. **Sirius Easy-Line Istapper (almindelig) 4,5 m** med separat medfølgende transformer og 5 m tilledning. **0,55-0,60 m overskud** føres om et carporthjørne **hvis fysisk monteringsvej tillader det**; afkort ikke.
-- **Guirlander:** To separate 2,7 m granguirlander på venstre (2,8 m) og højre (2,2 m) carportside, og 2 x 2,7 m om dørens 5,28 m U. Tre Easy-Line 7,9 m varm-hvide almindelige LED-kæder, én pr. lodret side samt én ved døren, vikles på guirlanderne. Kontrollér udendørs egnethed og realistisk lysfordeling.
+- **Guirlander:** To separate 2,7 m granguirlander på venstre murstensvæg (2,8 m) og højre træbeklædning (2,2 m), og 2 x 2,7 m om dørens 5,28 m U. Tre Easy-Line 7,9 m varm-hvide almindelige LED-kæder, én pr. lodret side samt én ved døren, vikles på guirlanderne. Kontrollér udendørs egnethed og realistisk lysfordeling. Venstre guirlande er 10 cm kortere end vægforløbet; højre har 50 cm overskud. Afklar placering uden afkortning. Tilføj egnede murbeslag og korrosionsbestandige træbeslag efter kontrol; antal og pris ikke fastlagt.
 - **HA:** ét fælles udendørs **NOUS A6Z** Zigbee-stik før den eksisterende fælles forlængerkabelrække. Ejeren har besluttet at købe modellen, men køb er ikke registreret. **Gammel ujordet kabelrække må ikke tages i brug uden vurdering af sikkerhed, stiktyper og behov for beskyttelsesjord.** Kameraet har separat PoE/LAN.
 
 ## Den konkrete Sirius-istapkurv, producentpriser 29.11.2026
