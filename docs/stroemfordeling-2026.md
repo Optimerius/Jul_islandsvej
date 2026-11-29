@@ -60,8 +60,8 @@ flowchart TD
   EB[Eksisterende udendørs udtag ved hoveddør i carport] --> ZB
   ZB --> FD[Kontrolleret udendørs 4-vejs strømfordeling]
   FD --> TF[Sirius transformer 1: forkant 3,90 m]
-  FD --> TL[Sirius transformer 2: venstre granguirlande 2,80 m]
-  FD --> TR[Sirius transformer 3: højre granguirlande 2,20 m]
+  FD --> TL[Sirius transformer 2: venstre granguirlande ved murstensvæg 2,80 m]
+  FD --> TR[Sirius transformer 3: højre granguirlande ved træbeklædning 2,20 m]
   FD --> TD[Sirius transformer 4: dør U-forløb 5,28 m]
 ```
 
@@ -72,7 +72,7 @@ Det er et **logisk diagram**. Placering, strømforsyning og kabler skal godkende
 | System | 2026-anvendelse | Transformer | Medfølgende tilslutningsledning |
 | --- | --- | --- | --- |
 | Sirius Top-Line Energy Iskrystal startsæt 2,5 m + 5 supplementsæt | 15 m tagrende, 600 LED | Én startsættransformer, 80V/24W mærkning (kontrollér på produkt) | **5 m** fra transformer til første lyssektion |
-| Sirius Easy-Line 40 LED, 3,9 m | Carportforkant | **31V, 3,6W, IP44** | **5 m** |
+| Sirius Easy-Line Istapper 4,5 m, 200 LED | Carportforkant | **Kontrollér mærkedata på valgt transformer** | **5 m** |
 | Sirius Easy-Line 80 LED, 7,9 m, **3 særskilte kæder** | Venstre side, højre side, dør | **31V, 3,6W, IP44** pr. kæde | **5 m pr. kæde** |
 
 Producentens Easy-Line (standard) oplyses **ikke at kunne udbygges**. **Easy-Line Connect** er en anden produktserie, og dens 5 m forlængerkabel må **ikke uden fabrikantbekræftelse** bruges til de valgte almindelige Easy-Line-kæder.
