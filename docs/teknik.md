@@ -14,9 +14,13 @@ Dette er en **plan**, ikke en udført elinstallation eller en elektrikers projek
 | D: Plantede juletræer | Tidligst 2027 | Afklares | Varmhvide lavvoltkæder | Egen styring |
 | E: Vinduer og evt. egen flisekant | Tidligst 2028 | Indendørs udtag / afklares | Stjerner / evt. lavvoltbelysning | Uafhængige zoner |
 
-## Skift af lysdesign 29.11.2026
+## Endeligt lysdesign og moduler, 29.11.2026
 
-Valgt visuelt udtryk: **Sirius Easy-Line Istapper, varm hvid** på hele facadens tagrende og carportens forkant. Standardprodukterne er faste længder **9 m og 4,5 m** med egne transformere og 5 m tilledninger og kan **ikke** udbygges/afkortes. Foreløbig 2 x 9 m + 1 x 4,5 m giver **3,0 m facadeoverskud og 0,55-0,60 m carportoverskud**; **købsblokering** indtil pæn længdeføring er bevist. Alternativ facade: **Easy-Line Connect Istapper** i kompatible 5 m moduler til præcis 15 m, men anden produktserie, varm hvid og transformer må verificeres særskilt. Tidligere specifikationer med Top-Line Iskrystal og 3,9 m Easy-Line på forkanten er **historiske og ikke gældende valg**. Se [indkøbsliste](indkoeb-2026.md).
+- **Facaden:** tre x 5 m **Sirius Easy-Line Connect Istapper 46517**, samlet 15 m og 600 LED, med egen **startpakke 46700** (31V/15W/IP44 og 5 m tilslutningsledning). Connect-serien er producentgodkendt til sammenkobling, op til 2000 LED. Colour Change fjernbetjening købes ikke: standard er varm hvid.
+- **Carportforkant:** én **almindelig Easy-Line Istapper 46430** á 4,5 m og 200 LED. Den har egen transformer/5 m tilslutningskabel. De resterende ca. 0,55-0,60 m skal føres om et passende hjørne uden afkortning og ikke hen over bilens frie højde.
+- **Serierne må ikke sammenkobles elektrisk**. De tilsluttes som to selvstændige lavvoltsystemer via hver sit strømforsyningsstik bag fælles HA-strømstyring, hvis den gamle udendørs kabelrække er sikkerhedsgodkendt.
+- **Forventet lysmatch:** 40 LED/m på Connect og ca. 44,4 LED/m på almindelig Easy-Line. Begge markedsføres som varmt hvidt; helt identisk farvetone og nedhængsmønster er ikke verificeret.
+- Tidligere foreløbig Top-Line 15 m-løsning, almindelig 9+9 m Easy-Line og 3,9 m 40 LED-forkant er **fravalgte, historiske skitser**. Kun den konkrete [indkøbsliste](indkoeb-2026.md) er gældende.
 
 ## Opmåling før indkøb
 
