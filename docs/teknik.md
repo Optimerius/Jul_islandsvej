@@ -25,7 +25,7 @@ Dette er en **plan**, ikke en udført elinstallation eller en elektrikers projek
 ## Opmåling før indkøb
 
 - **Facadens tagrende: 15,00 m (målt og oplyst af bruger, 20.11.2026).** Dette erstatter det tidligere usikre estimat på ca. 16 m bygningslængde og 17-18 m istaplys. Vælg **præcis 15 m lysende længde**, hvis muligt, eller kompatible moduler, der dækker strækningen uden uønsket overlængde. Kontrollér afslutninger, udhæng og forsyningskablets placering før bestilling.
-- **Carportens forkant: 3,90 m (målt), venstre side: 2,80 m, højre side: 2,20 m (målt og oplyst 20.11.2026).** Hvis 3,90 m er vandret afstand og toppen skråner 0,60 m, er faktisk skrålængde ca. **3,95 m**. Hvis 3,90 m allerede er målt langs skråkanten, bruges 3,90 m. Top + de to lodrette sider udgør ca. **8,90-8,95 m**, men øverste lys og lodrette granguirlander tælles **som separate varer**.
+- **Carportens forkant: 3,90 m (målt), venstre murstensvæg: 2,80 m, højre træbeklædning: 2,20 m (målt og oplyst 20.11.2026).** Hvis 3,90 m er vandret afstand og toppen skråner 0,60 m, er faktisk skrålængde ca. **3,95 m**. Hvis 3,90 m allerede er målt langs skråkanten, bruges 3,90 m. Top + de to lodrette sider udgør ca. **8,90-8,95 m**, men øverste lys og lodrette granguirlander tælles **som separate varer**.
 - **Indgangsdør i carport (brugerens opmåling, 20.11.2026):** venstre side **2,15 m**, over døren **0,98 m**, højre side **2,15 m**. Omvendt U-form omkring dør = **5,28 m** ud fra de oplyste mål. Arbejdsramme for guirlande: **5,28 m faktisk forløb**, men produktets faste længde skal vælges (fx 5,5 eller 6 m **kun hvis den findes** og overskud kan skjules pænt). Hvis guirlanden fastgøres udenfor karmen, kontrolleres det faktiske forløb; de 5,28 m er ikke en måling af monteringslinjen.
 - **Hoveddørens U-forløb: 5,28 m.** Carportens venstre lodrette side er **2,80 m** og højre **2,20 m**, i alt 5,00 m. Carportens forkant får sin egen ca. 4 m lyskæde, så forkanten må **ikke også tælles som guirlande** uden et særskilt designvalg.
 
@@ -52,8 +52,8 @@ Dette er en **plan**, ikke en udført elinstallation eller en elektrikers projek
 Den konkrete shortlist findes i [indkoeb-2026.md](indkoeb-2026.md). **Strømfordeling er nærmere analyseret i [stroemfordeling-2026.md](stroemfordeling-2026.md): en 4-vejs fordeler/boks må IKKE bestilles før fysisk kontrol af 4 transformere, stik, jord og pakninger.**
 
 - **Facade:** seks sammenkoblingsbare Top-Line Iskrystal-sektioner á 2,5 m med én transformer: 15,00 m og 600 LED.
-- **Carportforkant:** én separat Easy-Line kæde på 3,9 m.
-- **Lodrette carportsider:** hver sin 2,7 m granguirlande og **hver sin 7,9 m varmhvide lyskæde**. Det er nødvendigt for at undgå at forbinde siderne med en utilstrækkelig kæde hen over den næsten 4 m brede top.
+- **Carportforkant:** én separat almindelig Easy-Line Istapper 4,5 m; overskud 0,55-0,60 m håndteres uden afkortning.
+- **Lodrette carportsider:** hver sin 2,7 m granguirlande (monteret mod murstensvæg til venstre og træbeklædning til højre; ingen stolper; længdetilpasning afventer) og **hver sin 7,9 m varmhvide lyskæde**. Det er nødvendigt for at undgå at forbinde siderne med en utilstrækkelig kæde hen over den næsten 4 m brede top.
 - **Hoveddør:** to mekanisk sammensatte guirlander på 2,7 m (5,4 m total) og **sin egen 7,9 m varmhvide lyskæde**. Placer cirka 12 cm guirlandeoverskud uden at afkorte.
 - **Samlet carport:** 4 separate transformer-tilslutninger fordeles på de eksisterende udtag, hvis de er sikre og alle ligger bag samme fødeprop og ét fælles smart-stik. Kræver kontrol af stik, IP, strømforbrug og ledningslængder.
 
