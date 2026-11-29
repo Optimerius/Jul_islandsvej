@@ -9,7 +9,7 @@
 
 ## Reference for 2026
 
-På husets **lange facade**: istaplyskæder hænger fra tagrenden i regelmæssig rytme. På **carportens vandrette forkant**: jævn varm hvid belysning. Omkring carportåbningen og ved hoveddøren: kunstige granguirlander med varmhvide lyskæder.
+**Besluttet 29.11.2026:** Både langs husets **lange 15 m tagrende** og **carportens ca. 3,9 m forkant** skal der være **Sirius Easy-Line Istapper i varm hvid**, samme tydelige nedhængende 30/40/60/70 cm-rytme begge steder. Ikke Top-Line Iskrystal og ikke almindelig glat Easy-Line-lyskæde. Omkring carportåbningen og ved hoveddøren: kunstige granguirlander med varmhvide lyskæder.
 
 ### Det må ikke optræde på 2026-visualiseringer eller indkøbslister
 
