@@ -1,6 +1,6 @@
 # Home Assistant
 
-**Status 20.11.2026:** Den tilsluttede Home Assistant har aktiv MQTT og Zigbee2MQTT-enheder, mens ZHA er ignoreret. Dette er kontrolleret; der er endnu ikke købt/parret julelys-smart-stik. [NOUS A6Z har officiel Zigbee2MQTT-understøttelse](https://www.zigbee2mqtt.io/devices/A6Z.html). Ude-rækkevidde og fysisk stiktype skal testes.
+**Status 20.11.2026:** Den tilsluttede Home Assistant har aktiv MQTT og Zigbee2MQTT-enheder, mens ZHA er ignoreret. Dette er kontrolleret; NOUS A6Z er efterfølgende bekræftet bestilt (status opdateret 03.12.2026), men modtagelse, parring og test er ikke bekræftet. [NOUS A6Z har officiel Zigbee2MQTT-understøttelse](https://www.zigbee2mqtt.io/devices/A6Z.html). Ude-rækkevidde og fysisk stiktype skal testes.
 
 ## Valgt styringsprincip for 2026 (23.11.2026)
 
@@ -8,7 +8,7 @@
 
 Foreslået entity-id til denne variant: `switch.julelys_alle` (**ikke faktisk oprettet**).
 
-Se [vurdering af eksisterende forsyning](stroemfordeling-2026.md#nyt-fund-23112026-fælles-eksisterende-forsyning-mulighed-for-kun-ét-smart-stik).
+Se [vurdering af eksisterende forsyning](stroemfordeling-2026.md#faelles-forsyning).
 
 Det konkrete el-setup er endnu **ikke godkendt**, da en ældre fælles kabelføring og jord/IP er uafklaret. Kameraet får strøm separat via LAN/PoE og påvirkes ikke. Den nedenstående 2-zone-opbygning er alene fallback, hvis der er behov for separate kredse eller selvstændig styring. Eksisterende `ha/automations.example.yaml` er stadig **eksemplet til to zoner**, ikke konfigurationen for én fælles switch. Et eksempel til én switch findes i `ha/automations.one-plug.example.yaml`.
 

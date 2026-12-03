@@ -20,13 +20,16 @@ Ejeren har vist billeder af en eksisterende udendørs stikdåse- og forlængerka
 
 ## Valg 23.11.2026: eksisterende forlængerkabelrække og ét smart-stik
 
-Ejeren bekræfter, at kameraet får strøm fra LAN/PoE og ikke via kabelrækken. Kablerne langs udhænget bruges alene til eksisterende forlængerledninger. Valgt til 2026: Genbrug dem til julelyset og brug **ét** fælles Zigbee-smart-stik, forudsat at række, udtag og samlinger efter kontrol er egnede til udendørs brug. Ingen el-sikkerhedsgodkendelse er foretaget, og ingen køb eller installation er udført. Kontrollér stiktype, jord, RCD/HPFI, IP/vejrbeskyttelse, kabeltype, skader, belastning og om alle lys er tilsluttet efter samme fødeprop. Hvis kablerne ikke er egnede, udskiftes de på sikker vis. Separat zoneopdeling er ikke målet i 2026.
+Ejeren bekræfter, at kameraet får strøm fra LAN/PoE og ikke via kabelrækken. Kablerne langs udhænget bruges alene til eksisterende forlængerledninger. Valgt til 2026: Genbrug dem til julelyset og brug **ét** fælles Zigbee-smart-stik, forudsat at række, udtag og samlinger efter kontrol er egnede til udendørs brug. Ingen el-sikkerhedsgodkendelse eller installation var udført ved dette valg. Købsstatus er opdateret nedenfor pr. 03.12.2026. Kontrollér stiktype, jord, RCD/HPFI, IP/vejrbeskyttelse, kabeltype, skader, belastning og om alle lys er tilsluttet efter samme fødeprop. Hvis kablerne ikke er egnede, udskiftes de på sikker vis. Separat zoneopdeling er ikke målet i 2026.
 
 ## Åbne beslutninger
 
-- Præcise mål og sikker måde at komme til tagrenden.
-- Konkret lyskædesystem og eventuelt flere transformere.
-- Valg af Zigbee-integration og model med dokumenteret udendørs- og HA-egnethed.
+- Sikker adgang til tagrenden og faktiske kabelføringsveje.
+- Placering af 1,05-1,10 m overskydende carport-istapper uden afkortning.
+- Granguirlandealternativ efter udsolgt Nowel: produkt, pris og længdefordeling til 2,80 m, 2,20 m og hoveddør udvendig 5,50 m. Silvan-køb er ikke bekræftet.
+- Rustfri murbeslag/plugs til begge lodrette sider og træbeslag kun øverst; endelige antal og pris.
+- Eksisterende kabelrækkes sikkerhed, jord/Type K/Schuko, RCD/HPFI, IP med stik samlet, tilstand og fælles fødepunkt.
+- NOUS A6Z-modtagelse, Zigbee2MQTT-parring, udendørs rækkevidde og automatisk genstart af alle lysforløb.
 - Antal/arter/placering af levende træer fra 2027, bl.a. hensyn til fuldvoksen størrelse.
 - Om hæklys i 2027 og lys ved egen flisekant i 2028 faktisk ønskes.
 - Om tidspunkt for HA-slukning skal være kl. 23 eller tidligere.
@@ -35,6 +38,15 @@ Ejeren bekræfter, at kameraet får strøm fra LAN/PoE og ikke via kabelrækken.
 
 Registrér væsentlige ændringer her med dato og konsekvens for økonomi, tid og design. Undgå at beskrive ideer som udførte beslutninger.
 
-## Præcisering 29.11.2026
+## Seneste beslutning, registreret 03.12.2026
 
-Carporten har ingen fritstående stolper. Venstre side er murstensvæg (2,80 m), højre side er carportens træbeklædning (2,20 m). Begge får lodret granguirlande med varmhvid lyskæde, fastgjort mod underlaget. Monteringsmetode og beslag afklares før køb.
+- Ens **Sirius Easy-Line Connect Istapper 46517** på 15 m tagrende (3 x 5 m) og 3,90-3,95 m carportforkant (1 x 5 m). **To startpakker 46700**, én pr. placering. Almindelig Easy-Line Istapper 46430 og tidligere Top-Line-plan udgår.
+- Carportens **1,05-1,10 m overskud** er ikke løst. Ingen afkortning; mulig føring om hjørnet skal kontrolleres på stedet.
+- **2 x 46411, 7,9 m/80 LED** til hver sin lodrette side og **1 x 46419, 11,9 m/120 LED** til hoveddøren.
+- Begge lodrette sider er **murværk**, venstre 2,80 m og højre 2,20 m. Kun øverst er der træ. Ingen stolper. Dette erstatter oplysningen om træbeklædning på højre lodrette side.
+- Hoveddørens udvendige monteringsforløb er **5,50 m**; dette er styrende frem for den tidligere 5,28 m karmberegning. To guirlander på 2,7 m dækker ikke 5,50 m.
+- Købt: **100 tagrendekroge i Silvan, Rancho bindetråd 40 m og Branford strips 150 stk.** **NOUS A6Z, 1 stk., er bestilt**. Faktiske priser og købsdatoer er ikke oplyst; montering/parring er ikke bekræftet.
+- **Nowel er udsolgt**; alternativ fra Silvan er ikke bekræftet købt. Konkret guirlandeprodukt, længder og pris afventer.
+- **Sirius 1.241 kr.** = 796 + 198 + 158 + 89. Samlet betinget projektbudget **2.392 kr.**, rest **108 kr.** ved uændrede øvrige reserver. Faktiske betalinger, guirlandealternativ, beslag og eventuel el-udbedring kan ændre totalen.
+
+Registreringsdatoen ovenfor er dato for denne repository-opdatering, ikke en dokumenteret købsdato. Bestilt udstyr er ikke en godkendelse af eksisterende strømforsyning. Alle åbne el-sikkerhedsforhold består.

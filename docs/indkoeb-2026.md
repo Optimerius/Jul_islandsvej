@@ -1,48 +1,51 @@
-# Indkøbsliste 2026: varm hvid Sirius Easy-Line Istapper
+# Indkøbsliste og status 2026
 
-**Opdateret 29.11.2026. Produktvariant og længdefordeling nu løst for facade. Ingen køb dokumenteret.**
+**Opdateret 03.12.2026 efter ejerens seneste beslutning.** Priserne nedenfor er de aftalte planpriser fra samtalen, ikke en ny kontrol af dagspriser, lager eller checkout.
 
 ## Valgt lysdesign
 
-- **Facade:** 15,00 m tagrende dækkes **præcist** af 3 x 5,00 m **Sirius Easy-Line Connect Istapper**. Ét tilhørende Connect-startsæt giver transformer og 5 m forsyningsledning. Ingen afkortning, sammenkobling er godkendt i Connect-serien.
-- **Carportforkant:** 3,90 m, mulig skrålængde 3,95 m. **Sirius Easy-Line Istapper (almindelig) 4,5 m** med separat medfølgende transformer og 5 m tilledning. **0,55-0,60 m overskud** føres om et carporthjørne **hvis fysisk monteringsvej tillader det**; afkort ikke.
-- **Guirlander:** To separate 2,7 m granguirlander på venstre murstensvæg (2,8 m) og højre træbeklædning (2,2 m), og 2 x 2,7 m om dørens 5,28 m U. Tre Easy-Line 7,9 m varm-hvide almindelige LED-kæder, én pr. lodret side samt én ved døren, vikles på guirlanderne. Kontrollér udendørs egnethed og realistisk lysfordeling. Venstre guirlande er 10 cm kortere end vægforløbet; højre har 50 cm overskud. Afklar placering uden afkortning. Tilføj egnede murbeslag og korrosionsbestandige træbeslag efter kontrol; antal og pris ikke fastlagt.
-- **HA:** ét fælles udendørs **NOUS A6Z** Zigbee-stik før den eksisterende fælles forlængerkabelrække. Ejeren har besluttet at købe modellen, men køb er ikke registreret. **Gammel ujordet kabelrække må ikke tages i brug uden vurdering af sikkerhed, stiktyper og behov for beskyttelsesjord.** Kameraet har separat PoE/LAN.
+Tagrenden på 15,00 m får 3 x 5 m **Sirius Easy-Line Connect Istapper 46517** (600 LED). Carportforkanten på 3,90-3,95 m får 1 x samme 5 m **46517** (200 LED). Der bruges **to startpakker 46700**, én til hver placering. Carportens **1,05-1,10 m overskud skal afklares uden afkortning**; føring om hjørnet er kun en mulighed, indtil monteringsvejen er kontrolleret. Begge lodrette carportsider er **murværk** (venstre 2,80 m, højre 2,20 m); **kun øverst er der træ**, og der er ingen stolper. Hoveddørens udvendige monteringsforløb er **5,50 m**. Hver lodret side får sin egen **46411, 7,9 m/80 LED**; hoveddøren får **46419, 11,9 m/120 LED**. Granguirlandernes konkrete produkt og længdefordeling afventer.
 
-## Den konkrete Sirius-istapkurv, producentpriser 29.11.2026
+Almindelig Easy-Line Istapper 46430 og tidligere Top-Line-løsning udgår. Istapperne er nu præcis samme produkt begge steder. De to Connect-forløb har hver sin 46700-forsyning. De almindelige Easy-Line-guirlandekæder 46411/46419 har hver egen transformer og må ikke kobles til Connect.
+
+## Samlet Sirius-kurv, endnu ikke bekræftet bestilt
 
 | Produkt | Varenr. | Antal | Stk. | I alt | Link |
 | --- | --- | ---: | ---: | ---: | --- |
-| Sirius Easy-Line **Connect Istapper**, 5,0 m, 200 LED | **46517** | **3** | 199 kr. | **597 kr.** | https://www.sirius.dk/produkter/easy-line-connect-istapper-supplement-200-led--5-m |
-| Sirius Easy-Line **Connect startpakke**, 31V/15W/IP44 transformer + 5 m kabel | **46700** | **1** | 99 kr. | **99 kr.** | https://www.sirius.dk/produkter/easy-line-connect-startpakke--transformer--forl%C3%A6nger- |
-| Sirius **almindelig Easy-Line Istapper**, 4,5 m, 200 LED, inkl. egen transformer og 5 m tilledning | **46430** | **1** | 129 kr. | **129 kr.** | https://www.sirius.dk/produkter/lysk%C3%A6der--forl%C3%A6ngere-/easy-line/easy-line-istapper-200-led--4-5m--varm-hvid |
-| **Varesum** | | | | **825 kr.** | |
+| Easy-Line Connect Istapper, 5 m, 200 LED; 3 til tagrende + 1 til carport | 46517 | 4 | 199 kr. | 796 kr. | https://www.sirius.dk/produkter/easy-line-connect-istapper-supplement-200-led--5-m |
+| Easy-Line Connect startpakke; én pr. placering | 46700 | 2 | 99 kr. | 198 kr. | https://www.sirius.dk/produkter/easy-line-connect-startpakke--transformer--forl%C3%A6nger- |
+| Easy-Line, 7,9 m, 80 LED; én pr. lodret side | 46411 | 2 | 79 kr. | 158 kr. | https://www.sirius.dk/produkter/lysk%C3%A6der--forl%C3%A6ngere-/easy-line/easy-line-80-led--7-9m--varm-hvid |
+| Easy-Line, 11,9 m, 120 LED; hoveddør | 46419 | 1 | 89 kr. | 89 kr. | https://www.sirius.dk/produkter/lysk%C3%A6der--forl%C3%A6ngere-/easy-line/easy-line-120-led--11-9m--varm-hvid |
+| **Varesum, 9 varer** | | | | **1.241 kr.** | |
 
-**Fragt:** Sirius' handelsbetingelser siger 49 kr. i normal fragt og **gratis hjemmelevering fra 399 kr. for Sirius Club-medlemmer** (gratis medlemskab). Køb samlet som medlem: **825 kr. inkl. fragt** ved de registrerede priser; eventuel førstegangs-klubrabat er **ikke** medregnet.
+I alt **1.080 LED og fem transformere**: én til tagrenden, én til carportforkanten og tre til guirlanderne. Fire transformere hører til carport/hoveddør. Kontrollér typeskilte, kompatibilitet og de forventede 5 m tilledninger ved modtagelse. Varm hvid er valgt; Colour Change-fjernbetjening købes ikke.
 
-**VIGTIG SERIEFORSKEL:** Connect og almindelig Easy-Line er **ikke elektrisk kompatible med hinanden**; de får hver sin transformer og tilsluttes hver sit passende udendørs udtag. De ligner hinanden i LED-tæthed: Connect 200/5 m = **40 LED/m**, almindelig 200/4,5 m = **44,4 LED/m**, men producenten dokumenterer ikke, at varm-hvid farvetone eller istapmønster er fuldstændig identiske. **Connect tilbyder valgfrit farveskift, men uden Colour Change-fjernbetjening lyser den kun varmt hvidt.** Køb **ikke** fjernbetjeningen. Et andet alternativ, 2 x 9 m af den almindelige Easy-Line, er fravalgt fordi det giver **3 m overskud** ved tagrenden.
+Fragt og eventuel klub-/førstegangsrabat er ikke en bekræftet del af varesummen. Tidligere oplyst Sirius Club-fri fragt skal genkontrolleres ved betaling. Budgettets øvrige fragtreserve bevares.
 
-**Én 15W-transformer til 600 LED:** Sirius beskriver Easy-Line Connect som en 31V-serie, der understøtter op til 2000 LED; det planlagte sæt er 600 LED. Brug kun seriens egen 46700 transformer og kontroller typeskilt og installationsvejledning ved modtagelsen.
+## Bekræftede indkøb og resterende varer
 
-## Øvrige planlagte varer, endnu ikke bestilt
+Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (150 stk.) er købt; NOUS A6Z (1 stk.) er bestilt. Faktiske priser og købsdatoer er ikke oplyst. Sirius er valgt, men ikke bekræftet bestilt. Nowel er udsolgt; Silvan-alternativet er ikke bekræftet købt. Montering og HA-integration er ikke bekræftet udført.
 
-| Produkt | Antal | Foreløbig pris (genkontrollér ved bestilling) | Reference |
-| --- | ---: | ---: | --- |
-| Nowel guirlande uden lys á 2,7 m | 4 | 196 kr. | https://www.harald-nyborg.dk/nowel-granguirlande-270-cm-plast |
-| Sirius Easy-Line 7,9 m/80 LED til guirlander, **med egen transformer pr. kæde** | 3 | 237 kr. | https://www.sirius.dk/lyskaeder/easy-line |
-| NOUS A6Z udendørs Zigbee-stik, **1 stk** | 1 | ca. 189-192 kr. | https://distrinode.dk/nous-a6z-udendors-smartstik-zigbee-1-pak-energiovervagning |
-| Tagrendekroge | Efter valgte clips | 76 kr. (budget) | Ikke godkendt/indkøbt |
-| Monteringsmaterialer | Efter opmåling | 80 kr. (budget) | Ikke godkendt/indkøbt |
-| Kabler | Efter godkendt sikker løsning | 200 kr. (budget) | Ikke godkendt/indkøbt |
-| Forbindelsesbeskyttelse | Efter kontrol af IP | 100 kr. (budget) | Ikke godkendt/indkøbt |
-| Fragt/reserve for øvrige køb | | 200 kr. (budget) | Ikke dokumenteret fragtpris |
+| Produkt | Antal/længde | Status | Budgetbehandling |
+| --- | --- | --- | --- |
+| Tagrendekroge, Silvan | 100 stk. | Købt | Tidligere reserve 76 kr.; faktisk pris ukendt |
+| Rancho bindetråd | 40 m | Købt | Indgår i samlet monteringsreserve 80 kr.; faktisk pris ukendt |
+| Branford strips | 150 stk. | Købt | Samme monteringsreserve; faktisk pris ukendt |
+| NOUS A6Z | 1 stk. | Bestilt, modtagelse/parring ikke bekræftet | 299 kr. reserve; faktisk pris ukendt |
+| Nowel granguirlande, 2,7 m | Tidligere forslag: 4 stk. | Udsolgt; udgår af aktiv indkøbsliste | 196 kr. bevares kun som foreløbig guirlandereserve |
+| Granguirlandealternativ fra Silvan | Afventer variant og længdefordeling | Ikke bekræftet købt | Pris og tilstrækkelig længde ikke bekræftet |
+| Rustfri skrueøjer/skruekroge og plugs | Foreløbigt 30 skrueøjer, 20 skruekroge, 35-40 plugs | Ikke bekræftet købt; antal/type skal kontrolleres mod murværk og træ øverst | Dækning i monteringsreserve ikke verificeret |
+| Kabler | Efter opmåling og sikkerhedskontrol | Afventer | 200 kr. reserve |
+| Forbindelsesbeskyttelse | Efter fysisk kontrol | Afventer | 100 kr. reserve |
+| Øvrig fragt/uforudset | Afventer | Reserve | 200 kr. |
 
-**Foreløbigt samlet 2026-skøn efter projektets gamle budgetreserver: 2.213 kr.** Summen bruger **299 kr. som konservativ reserve til smart-stik** i stedet for observeret ca. 189-192 kr. Der er dermed **287 kr. til loftet på 2.500 kr.** Det er **ikke en verificeret komplet checkout-pris**, da fragt og nødvendige elfaglige ændringer ikke er beregnet.
+**Betinget samlet 2026-skøn: 2.392 kr.; rest til 2.500 kr.: 108 kr.** Dette er hele projektets skøn inklusive købte/bestilte poster til deres gamle reserver, ikke beløbet der mangler at blive betalt. Faktisk betaling er endnu ikke registreret. Se [budget](budget.md) og [CSV](../budget/budget.csv).
 
-## Inden bestilling eller montering
+## Afklares før resterende indkøb og montering
 
-1. Kontroller at 0,55-0,60 m ekstra carport-istapper kan føres ind under eller rundt om **en egnet kant**, uden unaturlig overlapning, nedhæng over biler eller klemning.
-2. Kontrollér visuelt at Connect og standard-Easy-Line giver acceptabelt match i varmt hvidt (ingen officiel garanti for fuldstændig ens Kelvin).
-3. Bekræft de konkrete **5 m forsyningskablers føring**, de tilgængelige udendørs udtag og pladsen til separate transformere.
-4. Den eksisterende **ujordede** forlængerkabelrække er ikke sikkerhedsgodkendt. Kontrollér med kompetent elektriker ved tvivl, om den kan bruges som udendørs forsyning, inkl. Type K/Schuko, RCD/HPFI, IP, tilstand og behov for beskyttelsesjord. Det udendørs NOUS A6Z-stik løser ikke automatisk disse forhold.
-5. Genkontrollér lager, pris og leveringsvilkår hos forhandler før betaling. Ingen ekstra dekorationszoner i 2026.
+1. Find sikker og diskret placering til **1,05-1,10 m** overskydende carport-istapper uden afkortning, klemning eller nedhæng over biler. Løsningen er ikke godkendt endnu.
+2. Vælg guirlander til venstre 2,80 m, højre 2,20 m og hoveddørens udvendige **5,50 m**. Tidligere 2 x 2,7 m ved døren giver kun 5,40 m og dækker ikke forløbet. Venstre enkeltguirlande på 2,7 m er også for kort. Ingen fast længdefordeling eller Silvan-bestilling er godkendt.
+3. Kontrollér kabelføringsveje, fem tilledninger og plads til fire carport-transformere.
+4. Den eksisterende kabelrækkes jordføring og udendørs egnethed er fortsat uafklaret. Kontrollér Type K/Schuko, beskyttelsesjord, RCD/HPFI, IP med stik samlet, kabeltilstand og alle endepunkter før brug. Ved tvivl anvendes kompetent elektriker. Det bestilte NOUS-stik godkender ikke den øvrige installation.
+5. Test at alle fem lysforløb tænder igen efter afbrydelse via NOUS A6Z; genstart og HA-rækkevidde er ikke dokumenteret.
+6. Genkontrollér pris, lager, fragt og produktvejledninger ved bestilling. Ingen nye dekorationszoner i 2026.

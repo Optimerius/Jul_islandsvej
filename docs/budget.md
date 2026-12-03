@@ -4,26 +4,36 @@ Dato for grundbudget: 2026-11-01. Konkret produktshortlist opdateret 2026-11-20.
 
 ## 2026, loft 2.500 kr.
 
-**Revideret 29.11.2026:** Hele facaden får **Sirius Easy-Line Connect Istapper præcis 15 m** (3 x 5 m á 199 kr.) plus 99 kr. startpakke. Carportforkant får separat **almindelig Easy-Line Istapper 4,5 m á 129 kr.** (0,55-0,60 m overdækning skal afklares). Sirius Club-medlemskab er gratis, og 825 kr. indkøb giver gratis fragt ved producentens gældende grænse på 399 kr. De to serier er ikke elektrisk kompatible og kræver egne transformere.
+**Revideret 03.12.2026:** Samme Sirius Easy-Line Connect Istapper **46517** på tagrende (3 stk.) og carportforkant (1 stk.). To startpakker **46700**. To **46411** til lodrette sider og én **46419** til hoveddør. Sirius-varesummen er **1.241 kr.** efter de senest aftalte planpriser; dagspriser, lager og fragt er ikke genkontrolleret.
 
-| Post | Foreløbig sum kr. |
+| Post | Betinget budget kr. |
 | --- | ---: |
-| 3 x Sirius Easy-Line Connect Istapper 5 m, 600 LED | 597 |
-| 1 x Connect startpakke transformer og 5 m kabel | 99 |
-| 1 x almindelig Easy-Line Istapper 4,5 m, 200 LED | 129 |
-| Fragt på de tre Sirius-istapvarer som Sirius Club-medlem | 0 |
-| 4 x 2,7 m granguirlande | 196 |
-| 3 x 7,9 m Easy-Line LED til guirlander | 237 |
-| Ét udendørs NOUS A6Z smart-stik, **budgetreserve** (enkeltstykpris ca. 189-192 kr.) | 299 |
-| Tagrendekroge | 76 |
-| Beslag og bindere | 80 |
-| Øvrige kabler, **kun efter kontrol** | 200 |
+| 3 x 46517 Connect Istapper 5 m til tagrende | 597 |
+| 1 x 46700 startpakke til tagrende | 99 |
+| 1 x 46517 Connect Istapper 5 m til carport | 199 |
+| 1 x 46700 startpakke til carport | 99 |
+| 2 x 46411 Easy-Line 7,9 m/80 LED til lodrette sider | 158 |
+| 1 x 46419 Easy-Line 11,9 m/120 LED til hoveddør | 89 |
+| **Sirius-delsum** | **1.241** |
+| Granguirlandealternativ, gammel reserve uden bekræftet produkt/pris | 196 |
+| NOUS A6Z, bestilt; gammel reserve, faktisk pris ukendt | 299 |
+| Tagrendekroge, 100 stk. købt i Silvan; gammel reserve | 76 |
+| Monteringsmaterialer inkl. købt Rancho bindetråd og Branford strips | 80 |
+| Øvrige kabler, kun efter kontrol | 200 |
 | Egnet beskyttelse til forbindelser | 100 |
-| Øvrig fragt/uforudset | 200 |
-| **Samlet betinget budgetskøn** | **2.213** |
-| **Rest op til oprindelig 2.500 kr.-ramme** | **287** |
+| Fragt/uforudset | 200 |
+| **Samlet betinget budgetskøn** | **2.392** |
+| **Rest til 2.500 kr.-rammen** | **108** |
 
-De øvrige tal er **budgetreserver**, ikke en samlet verificeret leveringspris. Eventuelt elektrikerarbejde og udbedring af den tidligere ejers gamle ujordede forlængerledningsrække er **ikke inkluderet** og kan gøre det nødvendigt at ændre plan eller økonomi. Ejeren har sagt, at NOUS A6Z skal købes, men der er endnu ikke registreret køb. [Se produktlinks og indkøbsforbehold](indkoeb-2026.md).
+CSV indeholder kun de enkelte budgetposter; Sirius-delsummen ovenfor må ikke tælles en ekstra gang. Beregning: 1.241 + 196 + 299 + 76 + 80 + 200 + 100 + 200 = **2.392 kr.**, dvs. 179 kr. mere end det tidligere skøn på 2.213 kr.
+
+Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (150 stk.) er købt; NOUS A6Z (1 stk.) er bestilt. Faktiske priser og købsdatoer er ikke oplyst. Sirius er valgt, men ikke bekræftet bestilt. Nowel er udsolgt; Silvan-alternativet er ikke bekræftet købt. Montering og HA-integration er ikke bekræftet udført.
+
+Alle `faktisk_kr`-felter er fortsat tomme: købsstatus er bekræftet, betalingerne er ikke oplyst. De købte monteringsvarer tælles kun i de eksisterende reserver, uden yderligere dobbeltpostering. Reserven på 80 kr. er ikke verificeret til at dække både de købte materialer og manglende rustfri beslag/plugs.
+
+Nowel er udsolgt. De 196 kr. er kun en bevaret planreserve til et alternativ; Silvan-produkt, antal, pris og længdefordeling er uafklaret. Hoveddørens udvendige **5,50 m** kræver mere end de gamle 2 x 2,7 m. Begge lodrette sider er murværk; kun øverst er træ.
+
+**Skønnet er hverken en komplet checkout-pris eller resterende betalingsbehov.** Fragt/rabatter er ikke bekræftet; eventuel elektriker, udbedring af gammel kabelføring, dyrere guirlander og ekstra monteringsbeslag kan ændre beløbet. Carportens **1,05-1,10 m overskud** skal løses uden afkortning. Alle el-sikkerhedsforbehold i [strømfordelingsplanen](stroemfordeling-2026.md) består. [Se produktliste og status](indkoeb-2026.md).
 
 ## 2027, foreløbig 3.500 kr.
 

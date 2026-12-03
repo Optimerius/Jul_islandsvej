@@ -1,16 +1,18 @@
 aar,zone,kategori,post,budget_kr,faktisk_kr,status,note
-2026,A,lys,Sirius Easy-Line Connect Istapper 5m gange 3,597,,Valgt,Præcis 15m facade og 600 LED; vare 46517
-2026,A,styring,Sirius Easy-Line Connect startpakke 46700,99,,Valgt,31V 15W IP44 transformer og 5m tilledning; producentgodkendt Connect
-2026,B,lys,Sirius almindelig Easy-Line Istapper 4.5m,129,,Valgt,Carport 3.90-3.95m; 0.55-0.60m overskud skal løses uden afkortning
-2026,B,dekoration,Nowel kunstig guirlande 2.7m gange 4,196,,Shortlist,Venstre 2.7m højre 2.7m og dør 5.4m mekanisk koblet
-2026,B,lys,Sirius Easy-Line 80 LED 7.9m gange 3,237,,Shortlist,Separat lys på venstre side højre side og hoveddør
-2026,A+B,styring,Et fælles Zigbee-smart-stik,299,,Afventer,Conservativ budgetreserve; den faktiske pris og Type K Schuko jord IP skal kontrolleres
-2026,A+B,el,Eksisterende forlængerledningsrække,0,,Afventer,Genbrug valgt forudsat sikkerhedskontrol; udbedring ikke prissat
-2026,A,montering,Tagrendekroge 20 pak gange 4,76,,Shortlist,Tilpas type og afstand efter tagrende
-2026,B,montering,Bindere og clips,80,,Estimat,Sikker aftagelig fastgørelse
+2026,A,lys,Sirius Easy-Line Connect Istapper 46517 5m gange 3,597,,Valgt,15m tagrende og 600 LED; ikke bekræftet bestilt
+2026,A,styring,Sirius Easy-Line Connect startpakke 46700,99,,Valgt,Egen forsyning til tagrende; ikke bekræftet bestilt
+2026,B,lys,Sirius Easy-Line Connect Istapper 46517 5m gange 1,199,,Valgt,Carport 3.90-3.95m; 1.05-1.10m overskud skal afklares uden afkortning
+2026,B,styring,Sirius Easy-Line Connect startpakke 46700,99,,Valgt,Egen forsyning til carportforkant; ikke bekræftet bestilt
+2026,B,dekoration,Granguirlandealternativ afventer,196,,Afventer,Nowel udsolgt; Silvan ikke bekræftet købt; gammel reserve uden bekræftet produkt eller pris; mål 2.80m og 2.20m samt dør udvendig 5.50m
+2026,B,lys,Sirius Easy-Line 46411 80 LED 7.9m gange 2,158,,Valgt,En pr. lodret murværksside; egen transformer pr. kæde; ikke bekræftet bestilt
+2026,B,lys,Sirius Easy-Line 46419 120 LED 11.9m gange 1,89,,Valgt,Hoveddør udvendigt forløb 5.50m; egen transformer; ikke bekræftet bestilt
+2026,A+B,styring,NOUS A6Z fælles Zigbee-smart-stik,299,,Bestilt,1 stk.; faktisk pris og modtagelse ukendt; tidligere budgetreserve bevaret; jord og IP uafklaret
+2026,A+B,el,Eksisterende forlængerledningsrække,0,,Afventer,Genbrug betinget af sikkerhedskontrol; el-udbedring ikke prissat
+2026,A,montering,Tagrendekroge Silvan 100 stk.,76,,Købt,Faktisk pris ukendt; gammel budgetreserve bevaret; type og afstand skal kontrolleres
+2026,B,montering,Monteringsmaterialer inkl. Rancho bindetråd og Branford strips,80,,Delvist købt,Rancho 40m og Branford 150 stk. købt; faktiske priser ukendte; rustfri beslag og plugs ikke bekræftet købt eller prissat; begge sider murværk kun træ øverst
 2026,A+B,el,Udendørs kabler,200,,Estimat,Kabelføring endnu ikke opmålt
 2026,B,el,Beskyttelsesløsning til samlinger,100,,Estimat,Egnethed afhænger af faktiske stik og montage
-2026,A+B,reserve,Fragt og uforudset,200,,Estimat,Meget lille margen under 2500
+2026,A+B,reserve,Fragt og uforudset,200,,Estimat,108 kr. rest til 2500 ved uændrede reserver; guirlandealternativ og faktiske priser kan ændre total
 2027,D,planter,Levende små juletræer,1350,,Foreløbig,Plantes permanent
 2027,D,lys,Varmhvide lys til træer,600,,Foreløbig,Lavvolt foretrækkes
 2027,C,lys,Eventuel hækbelysning,450,,Foreløbig,Ikke besluttet
