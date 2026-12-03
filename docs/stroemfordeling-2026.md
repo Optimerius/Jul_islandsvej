@@ -1,6 +1,6 @@
 # Strømfordeling og kabelplan, julelys 2026
 
-**Opdateret 03.12.2026:** NOUS A6Z er bestilt, men modtagelse, parring og installation er ikke bekræftet. Sirius-kurven er valgt til 1.241 kr.; ikke bekræftet bestilt. Købsstatus er adskilt fra sikkerhedsgodkendelse.
+**Opdateret 03.12.2026:** NOUS A6Z er bestilt, men modtagelse, parring og installation er ikke bekræftet. Sirius-kurven er valgt til 1.290 kr.; ikke bekræftet bestilt. Købsstatus er adskilt fra sikkerhedsgodkendelse.
 
 **Status: fælles tænd/sluk med ét smart-stik er valgt som design 23.11.2026, betinget af sikkerhedskontrol. Den gamle kabelføring er IKKE godkendt til brug endnu.**
 Udtag og kabler er vurderet ud fra fotos, ikke fysisk/el-teknisk inspiceret. Offentligt repository: ingen præcis placering, ledningsdiagram over husets faste installation eller personfølsomme oplysninger.
@@ -16,16 +16,17 @@ Ejeren har besluttet at **genbruge den eksisterende forlængerledningsrække**, 
 ```mermaid
 flowchart TD
   A[Eksisterende udendørs vægudtag] --> B[ET udendørs Zigbee smart-stik]
-  B --> C[Eksisterende kabelrækkes forsyningsstik]
+  B --> P[Egnet udendørs hovedfordeler]
+  P --> C[Eksisterende kabelrækkes forsyningsstik]
   C --> D[Udtag langs udhæng]
-  D --> E[Facade med 15 m istaplys]
-  D --> F[Carportens fire lysforsyninger]
+  D --> E[Facade med 15 m istaplys via 46700 og 46702]
+  P --> F[Central carportfordeler til fire lysforsyninger]
   HA[Home Assistant Zigbee2MQTT] -. tænd/sluk samlet .-> B
 ```
 
 **Kameraet forsynes med PoE via separat LAN-forbindelse og er **ikke** tilsluttet denne forsyningsrække. Der er ifølge ejeren udelukkende tilsluttet forlængerledninger til den omtalte fødeprop.**
 
-**Kritisk betingelse:** Alle valgte lysforsyninger skal i praksis være tilsluttet **bag det samme forsyningsstik**. Det er ikke bekræftet ud fra fotos, at alle endepunkter eller begge oprindelige strømudtag faktisk ligger bag ét stik. Smart-stikket afbryder kun den del af nettet, som er tilsluttet *efter* det.
+**Kritisk betingelse:** Alle valgte lysforsyninger skal i praksis være tilsluttet **bag det samme forsyningsstik**. Ejeren har bekræftet, at begge udtag under udhænget forsynes via vægudtaget ved indgangen; faktiske endepunkter og sikkerhed skal fortsat kontrolleres. Smart-stikket afbryder kun den del af nettet, som er tilsluttet *efter* det.
 
 Konsekvens: Én HA-enhed styrer alt samtidig. Zonerne A og B er stadig **fysiske dekorationsområder**, men ikke uafhængige HA-zoner i denne variant. Fremtidige år kan flere individuelle smart-stik placeres downstream, hvis de er elektrisk og miljømæssigt egnede. **Alternativet med to smart-stik forbliver et dokumenteret fallback**, men er ikke længere førstevalget.
 
@@ -71,11 +72,15 @@ flowchart TD
 
 Det er et **logisk diagram**. Placering, strømforsyning og kabler skal godkendes efter fysisk kontrol. 230V-delen samles helst nær det eksisterende udtag i den bedst mulige, producentgodkendte beskyttelse. Fra hver transformer føres lavvoltsledningen til starten af sin lyskæde.
 
+## Seneste præcisering af strømvejen
+
+Der er ét selvstændigt udendørs vægudtag ved indgangen, og to udtag under tagudhænget forsynes fra dette via den gamle kabelrække. Udtagene ligger cirka en tredjedel inde fra hver ende af tagrenden, dvs. cirka 5 m vandret til nærmeste ende. Én original Sirius Connect-forlænger 46702 på 5 m til 49 kr. tilføjes til facaden, så den planlagte tilledning bliver 10 m. Den faktiske kabelvej kontrolleres ved montage. Efter NOUS A6Z planlægges egnet udendørs fordeling med én gren til facaden og én til en central carportfordeler med plads til fire transformere. De tre almindelige Easy-Line-guirlandekæder bruger deres egne tilledninger; 46702 er kun til Connect. Den gamle kabelrække må ikke tilsluttes før faglig sikkerhedskontrol; alternativt etableres sikker erstatning. Fordeler, jordoverførsel, IP, RCD og faktiske kabellængder er ikke endeligt godkendt.
+
 ## Gældende lysforsyninger og tilledninger
 
 | System | 2026-anvendelse | Transformer | Forventet medfølgende tilledning |
 | --- | --- | --- | --- |
-| 3 x Connect Istapper 46517, 5 m/200 LED | 15 m tagrende, 600 LED | 1 x 46700 | 5 m fra startpakke |
+| 3 x Connect Istapper 46517, 5 m/200 LED | 15 m tagrende, 600 LED | 1 x 46700 | 5 m fra startpakke + 5 m original 46702 |
 | 1 x Connect Istapper 46517, 5 m/200 LED | 3,90-3,95 m carportforkant | 1 x 46700 | 5 m fra startpakke |
 | 2 x Easy-Line 46411, 7,9 m/80 LED | Lodrette murværkssider 2,80 m og 2,20 m | Egen transformer pr. kæde | 5 m pr. kæde |
 | 1 x Easy-Line 46419, 11,9 m/120 LED | Hoveddør, udvendig monteringslinje 5,50 m | Egen transformer | 5 m |
@@ -84,11 +89,11 @@ Varenumre, tilledninger og alle mærkedata kontrolleres mod vejledning/typeskilt
 
 **Fem transformere i alt, fire i carport/hoveddør.** 1.080 LED er en optælling, ikke en effektmåling. Den tidligere beregning på 38,4 W er ikke gældende for denne kurv; samlet netforbrug og dimensioneringsgrundlag afventer typeskilte, vejledninger og kontrol af den faktiske installation. Jord, vandbeskyttelse, varme og fysisk plads til alle transformere er fortsat uafklaret.
 
-Carportforkantens **1,05-1,10 m overskud skal afklares uden afkortning**. Begge lodrette sider er murværk, kun øverst er træ. Guirlandeprodukt og Silvan-køb er ikke bekræftet; Nowel er udsolgt. Dette ændrer ikke behovet for fire separate carportforsyninger.
+Carportforkantens **1,05-1,10 m overskud føres langs sidetagrenden** uden afkortning; ejeren har bekræftet placeringen. Begge lodrette sider er murværk, kun øverst er træ. Guirlandeprodukt og Silvan-køb er ikke bekræftet; Nowel er udsolgt. Dette ændrer ikke behovet for fire separate carportforsyninger.
 
 ### Kabelrutetjek før indkøb
 
-Mål den **faktiske kabelvej** langs væg, hjørne og loft fra den påtænkte transformerplacering, ikke luftlinjen. Første lysdiode skal kunne nås med medfølgende 5 m kabel, uden stramning.
+Mål den **faktiske kabelvej** langs væg, hjørne og loft fra den påtænkte transformerplacering, ikke luftlinjen. Første lysdiode skal kunne nås uden stramning; 10 m planlagt til facade, 5 m til øvrige forløb.
 
 | Strækning fra mulig 4-vejs fordeling ved hoveddøren | Tilgængeligt ud fra produktspecifikation | Opmåling | Resultat |
 | --- | ---: | --- | --- |
@@ -96,7 +101,7 @@ Mål den **faktiske kabelvej** langs væg, hjørne og loft fra den påtænkte tr
 | Til start på venstre granguirlande | 5,0 m | AFVENTER | AFVENTER |
 | Til start på højre granguirlande | 5,0 m | AFVENTER | AFVENTER |
 | Til start på hoveddørens guirlande | 5,0 m | AFVENTER | AFVENTER |
-| Under tagrenden: strømudtag til start på facadens Connect-istapper | 5,0 m | AFVENTER | AFVENTER |
+| Under tagrenden: strømudtag til start på facadens Connect-istapper | 10,0 m med 46702 | Ca. 5 m vandret, faktisk rute afventer | Forlænger valgt |
 
 Hvis en rute overstiger 5 m, må der **ikke** bare sættes en tilfældig 31V-forlænger på. Muligheder: Flyt fordelingen på egnet måde, vælg et alternativt kædesystem med dokumenteret kompatibel forlængelse, eller vælg et godkendt udendørs 230V-kabel til en egnet anden placering. Kablets længde kan ikke fastlægges fra facadefotos alene.
 
