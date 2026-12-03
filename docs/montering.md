@@ -5,11 +5,13 @@
 - [x] Lysforløb oplyst: tagrende 15,00 m, carportforkant 3,90-3,95 m, lodrette sider 2,80/2,20 m og hoveddør udvendig 5,50 m.
 - [ ] Mål de faktiske kabelføringsveje; tilledninger er ikke opmålt.
 - [ ] Undersøg sikkert arbejdsniveau: stige/platform eller faglig hjælp.
-- [ ] Gennemgå begge eksisterende strømudtag og RCD-beskyttelse.
+- [ ] Gennemgå vægudtag og begge afhængige udtag under udhænget og RCD-beskyttelse.
 - [ ] Undersøg, om egnede udendørs Zigbee-enheder kan nås fra HA.
 - [ ] Vælg **ens varmhvidt** lys, afklar IP-klassifikation og strømforsyningskrav.
 - [ ] Lav placeringstegning af de to fysiske dekorationsområder med ét fælles NOUS A6Z (bestilt, ikke bekræftet parret).
-- [ ] Afklar 1,05-1,10 m overskud fra carportens 5 m Connect 46517 uden afkortning; føring om hjørnet er ikke godkendt endnu.
+- [x] Placering af overskud fra carportens Connect 46517 afklaret: 1,05-1,10 m langs sidetagrenden.
+- [ ] Montér overskuddet uden afkortning med egnede tagrendekroge.
+- [ ] Kontrollér facadens 10 m tilledning (46700 + 46702) og carportens øvrige 5 m tilledninger.
 - [ ] Vælg guirlandealternativ: Nowel er udsolgt, Silvan er ikke bekræftet købt. Dørens 5,50 m kan ikke dækkes af 2 x 2,7 m.
 
 Købt: tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m), Branford strips (150 stk.). Egnethed og endelige beslag er ikke dermed afklaret. Rustfri beslag/plugs er ikke bekræftet købt.
