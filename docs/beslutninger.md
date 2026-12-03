@@ -47,10 +47,14 @@ Registrér væsentlige ændringer her med dato og konsekvens for økonomi, tid o
 - Hoveddørens udvendige monteringsforløb er **5,50 m**; dette er styrende frem for den tidligere 5,28 m karmberegning. To guirlander på 2,7 m dækker ikke 5,50 m.
 - Købt: **100 tagrendekroge i Silvan, Rancho bindetråd 40 m og Branford strips 150 stk.** **NOUS A6Z, 1 stk., er bestilt**. Faktiske priser og købsdatoer er ikke oplyst; montering/parring er ikke bekræftet.
 - **Nowel er udsolgt**; alternativ fra Silvan er ikke bekræftet købt. Konkret guirlandeprodukt, længder og pris afventer.
-- **Sirius 1.290 kr.** = 796 + 198 + 158 + 89 + 49. Samlet betinget projektbudget **2.441 kr.**, rest **59 kr.** ved uændrede øvrige reserver. Faktiske betalinger, guirlandealternativ, beslag og eventuel el-udbedring kan ændre totalen.
+- **Sirius 1.290 kr.** = 796 + 198 + 158 + 89 + 49. Samlet betinget projektbudget **2.312 kr.**, rest **188 kr.** ved uændrede øvrige reserver. Faktiske betalinger, guirlandealternativ, beslag og eventuel el-udbedring kan ændre totalen.
 
 Registreringsdatoen ovenfor er dato for denne repository-opdatering, ikke en dokumenteret købsdato. Bestilt udstyr er ikke en godkendelse af eksisterende strømforsyning. Alle åbne el-sikkerhedsforhold består.
 
 ## Seneste beslutning 03.12.2026: forlænger og fælles fordeling
 
 Der er ét selvstændigt udendørs vægudtag ved indgangen, og to udtag under tagudhænget forsynes fra dette via den gamle kabelrække. Udtagene ligger cirka en tredjedel inde fra hver ende af tagrenden, dvs. cirka 5 m vandret til nærmeste ende. Én original Sirius Connect-forlænger 46702 på 5 m til 49 kr. tilføjes til facaden, så den planlagte tilledning bliver 10 m. Den faktiske kabelvej kontrolleres ved montage. Efter NOUS A6Z planlægges egnet udendørs fordeling med én gren til facaden og én til en central carportfordeler med plads til fire transformere. De tre almindelige Easy-Line-guirlandekæder bruger deres egne tilledninger; 46702 er kun til Connect. Den gamle kabelrække må ikke tilsluttes før faglig sikkerhedskontrol; alternativt etableres sikker erstatning. Fordeler, jordoverførsel, IP, RCD og faktiske kabellængder er ikke endeligt godkendt.
+
+## Bekræftet køb 03.12.2026
+
+Sirius: alle 10 planlagte varer bestilt til 1.161 kr. inkl. gratis fragt, 129 kr. under planprisen 1.290 kr. Revideret projektskøn 2.312 kr. med uændrede øvrige reserver; rest 188 kr. Modtagelse og test afventer. Ordrenummer og kvittering holdes privat.
