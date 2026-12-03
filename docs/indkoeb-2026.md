@@ -8,7 +8,7 @@ Tagrenden på 15,00 m får 3 x 5 m **Sirius Easy-Line Connect Istapper 46517** (
 
 Almindelig Easy-Line Istapper 46430 og tidligere Top-Line-løsning udgår. Istapperne er nu præcis samme produkt begge steder. De to Connect-forløb har hver sin 46700-forsyning. De almindelige Easy-Line-guirlandekæder 46411/46419 har hver egen transformer og må ikke kobles til Connect.
 
-## Samlet Sirius-kurv, endnu ikke bekræftet bestilt
+## Bekræftet Sirius-ordre 03.12.2026
 
 | Produkt | Varenr. | Antal | Stk. | I alt | Link |
 | --- | --- | ---: | ---: | ---: | --- |
@@ -21,11 +21,11 @@ Almindelig Easy-Line Istapper 46430 og tidligere Top-Line-løsning udgår. Istap
 
 I alt **1.080 LED og fem transformere**: én til tagrenden, én til carportforkanten og tre til guirlanderne. Fire transformere hører til carport/hoveddør. Kontrollér typeskilte, kompatibilitet og de forventede 5 m tilledninger ved modtagelse. Varm hvid er valgt; Colour Change-fjernbetjening købes ikke.
 
-Fragt og eventuel klub-/førstegangsrabat er ikke en bekræftet del af varesummen. Tidligere oplyst Sirius Club-fri fragt skal genkontrolleres ved betaling. Budgettets øvrige fragtreserve bevares.
+Ordrebekræftelse: 10 varer, 1.161 kr. inkl. moms og gratis fragt efter 10 % rabat (129 kr.). Tabellen viser de oprindelige planpriser. Øvrig fragtreserve bevares. Modtagelse afventer.
 
 ## Bekræftede indkøb og resterende varer
 
-Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (150 stk.) er købt; NOUS A6Z (1 stk.) er bestilt. Faktiske priser og købsdatoer er ikke oplyst. Sirius er valgt, men ikke bekræftet bestilt. Nowel er udsolgt; Silvan-alternativet er ikke bekræftet købt. Montering og HA-integration er ikke bekræftet udført.
+Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (150 stk.) er købt; NOUS A6Z (1 stk.) er bestilt. Faktiske priser og købsdatoer er ikke oplyst. Sirius er bestilt 03.12.2026 for 1.161 kr. inkl. fragt; modtagelse afventer. Nowel er udsolgt; Silvan-alternativet er ikke bekræftet købt. Montering og HA-integration er ikke bekræftet udført.
 
 | Produkt | Antal/længde | Status | Budgetbehandling |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (1
 | Forbindelsesbeskyttelse | Efter fysisk kontrol | Afventer | 100 kr. reserve |
 | Øvrig fragt/uforudset | Afventer | Reserve | 200 kr. |
 
-**Betinget samlet 2026-skøn: 2.441 kr.; rest til 2.500 kr.: 59 kr.** Dette er hele projektets skøn inklusive købte/bestilte poster til deres gamle reserver, ikke beløbet der mangler at blive betalt. Faktisk betaling er endnu ikke registreret. Se [budget](budget.md) og [CSV](../budget/budget.csv).
+**Betinget samlet 2026-skøn: 2.312 kr.; rest til 2.500 kr.: 188 kr.** Dette er hele projektets skøn inklusive købte/bestilte poster til deres gamle reserver, ikke beløbet der mangler at blive betalt. Sirius-beløbet er registreret; øvrige faktiske betalinger afventer. Se [budget](budget.md) og [CSV](../budget/budget.csv).
 
 ## Afklares før resterende indkøb og montering
 
