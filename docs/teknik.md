@@ -32,7 +32,7 @@ Carportens forkant er 3,90 m målt, eventuelt 3,95 m langs skråkanten. Derfor e
 
 Nowel er udsolgt; Silvan-alternativet er ikke bekræftet købt. Granguirlandeprodukt, længdefordeling, murbeslag/plugs og pris afventer. Almindelig Easy-Line Istapper 46430, Top-Line Iskrystal og de tidligere glatte forkantskæder udgår af aktiv plan.
 
-Sirius er valgt til **1.290 kr.**, ikke bekræftet bestilt. NOUS A6Z er bestilt; tagrendekroge, Rancho bindetråd og Branford strips er købt. Dette ændrer ikke den åbne el-sikkerhedsstatus.
+Sirius er bestilt til **1.161 kr.** inkl. fragt; modtagelse afventer. NOUS A6Z er bestilt; tagrendekroge, Rancho bindetråd og Branford strips er købt. Dette ændrer ikke den åbne el-sikkerhedsstatus.
 
 ## Regel for ikke-afkortelige produkter
 
