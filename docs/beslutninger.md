@@ -25,7 +25,7 @@ Ejeren bekræfter, at kameraet får strøm fra LAN/PoE og ikke via kabelrækken.
 ## Åbne beslutninger
 
 - Sikker adgang til tagrenden og faktiske kabelføringsveje.
-- Placering af 1,05-1,10 m overskydende carport-istapper uden afkortning.
+- Montage af 1,05-1,10 m overskydende carport-istapper langs sidetagrenden; placering er afklaret.
 - Granguirlandealternativ efter udsolgt Nowel: produkt, pris og længdefordeling til 2,80 m, 2,20 m og hoveddør udvendig 5,50 m. Silvan-køb er ikke bekræftet.
 - Rustfri murbeslag/plugs til begge lodrette sider og træbeslag kun øverst; endelige antal og pris.
 - Eksisterende kabelrækkes sikkerhed, jord/Type K/Schuko, RCD/HPFI, IP med stik samlet, tilstand og fælles fødepunkt.
@@ -41,12 +41,16 @@ Registrér væsentlige ændringer her med dato og konsekvens for økonomi, tid o
 ## Seneste beslutning, registreret 03.12.2026
 
 - Ens **Sirius Easy-Line Connect Istapper 46517** på 15 m tagrende (3 x 5 m) og 3,90-3,95 m carportforkant (1 x 5 m). **To startpakker 46700**, én pr. placering. Almindelig Easy-Line Istapper 46430 og tidligere Top-Line-plan udgår.
-- Carportens **1,05-1,10 m overskud** er ikke løst. Ingen afkortning; mulig føring om hjørnet skal kontrolleres på stedet.
+- Carportens **1,05-1,10 m overskud** føres langs sidetagrenden efter ejerens bekræftelse. Ingen afkortning.
 - **2 x 46411, 7,9 m/80 LED** til hver sin lodrette side og **1 x 46419, 11,9 m/120 LED** til hoveddøren.
 - Begge lodrette sider er **murværk**, venstre 2,80 m og højre 2,20 m. Kun øverst er der træ. Ingen stolper. Dette erstatter oplysningen om træbeklædning på højre lodrette side.
 - Hoveddørens udvendige monteringsforløb er **5,50 m**; dette er styrende frem for den tidligere 5,28 m karmberegning. To guirlander på 2,7 m dækker ikke 5,50 m.
 - Købt: **100 tagrendekroge i Silvan, Rancho bindetråd 40 m og Branford strips 150 stk.** **NOUS A6Z, 1 stk., er bestilt**. Faktiske priser og købsdatoer er ikke oplyst; montering/parring er ikke bekræftet.
 - **Nowel er udsolgt**; alternativ fra Silvan er ikke bekræftet købt. Konkret guirlandeprodukt, længder og pris afventer.
-- **Sirius 1.241 kr.** = 796 + 198 + 158 + 89. Samlet betinget projektbudget **2.392 kr.**, rest **108 kr.** ved uændrede øvrige reserver. Faktiske betalinger, guirlandealternativ, beslag og eventuel el-udbedring kan ændre totalen.
+- **Sirius 1.290 kr.** = 796 + 198 + 158 + 89 + 49. Samlet betinget projektbudget **2.441 kr.**, rest **59 kr.** ved uændrede øvrige reserver. Faktiske betalinger, guirlandealternativ, beslag og eventuel el-udbedring kan ændre totalen.
 
 Registreringsdatoen ovenfor er dato for denne repository-opdatering, ikke en dokumenteret købsdato. Bestilt udstyr er ikke en godkendelse af eksisterende strømforsyning. Alle åbne el-sikkerhedsforhold består.
+
+## Seneste beslutning 03.12.2026: forlænger og fælles fordeling
+
+Der er ét selvstændigt udendørs vægudtag ved indgangen, og to udtag under tagudhænget forsynes fra dette via den gamle kabelrække. Udtagene ligger cirka en tredjedel inde fra hver ende af tagrenden, dvs. cirka 5 m vandret til nærmeste ende. Én original Sirius Connect-forlænger 46702 på 5 m til 49 kr. tilføjes til facaden, så den planlagte tilledning bliver 10 m. Den faktiske kabelvej kontrolleres ved montage. Efter NOUS A6Z planlægges egnet udendørs fordeling med én gren til facaden og én til en central carportfordeler med plads til fire transformere. De tre almindelige Easy-Line-guirlandekæder bruger deres egne tilledninger; 46702 er kun til Connect. Den gamle kabelrække må ikke tilsluttes før faglig sikkerhedskontrol; alternativt etableres sikker erstatning. Fordeler, jordoverførsel, IP, RCD og faktiske kabellængder er ikke endeligt godkendt.
