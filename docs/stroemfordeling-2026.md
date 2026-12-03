@@ -1,6 +1,6 @@
 # Strømfordeling og kabelplan, julelys 2026
 
-**Opdateret 03.12.2026:** NOUS A6Z er bestilt, men modtagelse, parring og installation er ikke bekræftet. Sirius-kurven er valgt til 1.290 kr.; ikke bekræftet bestilt. Købsstatus er adskilt fra sikkerhedsgodkendelse.
+**Opdateret 03.12.2026:** NOUS A6Z er bestilt, men modtagelse, parring og installation er ikke bekræftet. Sirius-ordren er bekræftet 03.12.2026 til 1.161 kr. inkl. fragt; modtagelse afventer. Købsstatus er adskilt fra sikkerhedsgodkendelse.
 
 **Status: fælles tænd/sluk med ét smart-stik er valgt som design 23.11.2026, betinget af sikkerhedskontrol. Den gamle kabelføring er IKKE godkendt til brug endnu.**
 Udtag og kabler er vurderet ud fra fotos, ikke fysisk/el-teknisk inspiceret. Offentligt repository: ingen præcis placering, ledningsdiagram over husets faste installation eller personfølsomme oplysninger.
@@ -160,7 +160,7 @@ Links:
 - [ ] Godkend sikker placering, varmeforhold, ophæng og evt. kabelboksens pakninger.
 - [ ] Revider budget og produktliste, når kabelbehov er kendt.
 
-**NOUS A6Z er bestilt. Sirius, konkret strømfordeler/boks og kabler er ikke bekræftet bestilt. Ingen installation eller sikkerhedsgodkendelse er bekræftet udført.**
+**NOUS A6Z er bestilt. Sirius er bestilt; konkret strømfordeler/boks og øvrige kabler er ikke bekræftet bestilt. Ingen installation eller sikkerhedsgodkendelse er bekræftet udført.**
 
 ## Kontrol af eksisterende IKEA-smart-stik, 23.11.2026
 
