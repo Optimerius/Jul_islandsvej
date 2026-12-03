@@ -2,11 +2,11 @@
 
 Et flerårigt projekt for julebelysning af hus, carport og have, styret via Home Assistant (HA).
 
-**Status pr. 3. december 2026:** Ens istapper er valgt på tagrende og carportforkant. Tagrenden på 15,00 m får 3 x 5 m **Sirius Easy-Line Connect Istapper 46517** (600 LED). Carportforkanten på 3,90-3,95 m får 1 x samme 5 m **46517** (200 LED). Der bruges **to startpakker 46700**, én til hver placering. Carportens **1,05-1,10 m overskud skal afklares uden afkortning**; føring om hjørnet er kun en mulighed, indtil monteringsvejen er kontrolleret. Begge lodrette carportsider er **murværk** (venstre 2,80 m, højre 2,20 m); **kun øverst er der træ**, og der er ingen stolper. Hoveddørens udvendige monteringsforløb er **5,50 m**. Hver lodret side får sin egen **46411, 7,9 m/80 LED**; hoveddøren får **46419, 11,9 m/120 LED**. Granguirlandernes konkrete produkt og længdefordeling afventer.
+**Status pr. 3. december 2026:** Ens istapper er valgt på tagrende og carportforkant. Tagrenden på 15,00 m får 3 x 5 m **Sirius Easy-Line Connect Istapper 46517** (600 LED). Carportforkanten på 3,90-3,95 m får 1 x samme 5 m **46517** (200 LED). Der bruges **to startpakker 46700**, én til hver placering. Carportens **1,05-1,10 m overskud føres rundt om hjørnet langs sidetagrenden** efter ejerens bekræftelse; ingen afkortning. Fastgørelse kontrolleres ved montage. Begge lodrette carportsider er **murværk** (venstre 2,80 m, højre 2,20 m); **kun øverst er der træ**, og der er ingen stolper. Hoveddørens udvendige monteringsforløb er **5,50 m**. Hver lodret side får sin egen **46411, 7,9 m/80 LED**; hoveddøren får **46419, 11,9 m/120 LED**. Granguirlandernes konkrete produkt og længdefordeling afventer.
 
 Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (150 stk.) er købt; NOUS A6Z (1 stk.) er bestilt. Faktiske priser og købsdatoer er ikke oplyst. Sirius er valgt, men ikke bekræftet bestilt. Nowel er udsolgt; Silvan-alternativet er ikke bekræftet købt. Montering og HA-integration er ikke bekræftet udført.
 
-Fælles tænd/sluk med **ét smart-stik** er valgt som 2026-design. Eksisterende kabelrække ønskes genbrugt, men **el-sikkerhed, jord, RCD/HPFI, IP og kabelføring er fortsat uafklaret**. Kameraet har separat PoE. Sirius-varesum: **1.241 kr.**; betinget samlet budgetskøn **2.392 kr.**, rest **108 kr.** til loftet på 2.500 kr. Ukendte faktiske priser, guirlandealternativ og eventuel el-udbedring kan ændre totalen.
+Fælles tænd/sluk med **ét smart-stik** er valgt som 2026-design. Eksisterende kabelrække ønskes genbrugt, men **el-sikkerhed, jord, RCD/HPFI, IP og kabelføring er fortsat uafklaret**. Kameraet har separat PoE. Sirius-varesum: **1.290 kr.**; betinget samlet budgetskøn **2.441 kr.**, rest **59 kr.** til loftet på 2.500 kr. Ukendte faktiske priser, guirlandealternativ og eventuel el-udbedring kan ændre totalen.
 
 ## Målet
 
@@ -29,7 +29,7 @@ Det tidligere skøn på 7.600 kr. er opjusteret, fordi 2027 nu omfatter **plantn
 
 **Kun** facadens istaplys og carport/indgang får julebelysning i 2026. **Ingen** træer, hæklys, vinduesstjerner, lys langs flisekant/fortov, facade-buske, tagryg eller taggavl indgår i 2026.
 
-To eksisterende forsyningspunkter er oplyst: et udendørs strømudtag under tagrenden og et ved hoveddøren i carporten. Begge skal kontrolleres før brug. Placeringer er bevidst kun beskrevet overordnet, da repositoryet er offentligt.
+Der er ét selvstændigt udendørs vægudtag ved indgangen, og to udtag under tagudhænget forsynes fra dette via den gamle kabelrække. Udtagene ligger cirka en tredjedel inde fra hver ende af tagrenden, dvs. cirka 5 m vandret til nærmeste ende. Én original Sirius Connect-forlænger 46702 på 5 m til 49 kr. tilføjes til facaden, så den planlagte tilledning bliver 10 m. Den faktiske kabelvej kontrolleres ved montage. Efter NOUS A6Z planlægges egnet udendørs fordeling med én gren til facaden og én til en central carportfordeler med plads til fire transformere. De tre almindelige Easy-Line-guirlandekæder bruger deres egne tilledninger; 46702 er kun til Connect. Den gamle kabelrække må ikke tilsluttes før faglig sikkerhedskontrol; alternativt etableres sikker erstatning. Fordeler, jordoverførsel, IP, RCD og faktiske kabellængder er ikke endeligt godkendt.
 
 ## Dokumentation
 
