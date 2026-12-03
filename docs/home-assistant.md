@@ -4,7 +4,7 @@
 
 ## Valgt styringsprincip for 2026 (23.11.2026)
 
-Én fælles smart-plug før den eksisterende forsyningsrække er nu **valgt som styringsprincip**. Den gamle forlængerledningsrække skal først inspiceres og eventuelt udbedres/udskiftes. Når den er godkendt, kan ét smart-stik tænde og slukke hele julelyset.
+Én fælles smart-plug før en egnet udendørs hovedfordeler med grene til facade og carport er nu **valgt som styringsprincip**. Den gamle forlængerledningsrække skal først inspiceres og eventuelt udbedres/udskiftes. Når den er godkendt, kan ét smart-stik tænde og slukke hele julelyset.
 
 Foreslået entity-id til denne variant: `switch.julelys_alle` (**ikke faktisk oprettet**).
 
