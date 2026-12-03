@@ -9,7 +9,7 @@
 
 ## Reference for 2026
 
-**Præciseret 03.12.2026:** Tagrenden på 15,00 m får 3 x 5 m **Sirius Easy-Line Connect Istapper 46517** (600 LED). Carportforkanten på 3,90-3,95 m får 1 x samme 5 m **46517** (200 LED). Der bruges **to startpakker 46700**, én til hver placering. Carportens **1,05-1,10 m overskud skal afklares uden afkortning**; føring om hjørnet er kun en mulighed, indtil monteringsvejen er kontrolleret. Begge lodrette carportsider er **murværk** (venstre 2,80 m, højre 2,20 m); **kun øverst er der træ**, og der er ingen stolper. Hoveddørens udvendige monteringsforløb er **5,50 m**. Hver lodret side får sin egen **46411, 7,9 m/80 LED**; hoveddøren får **46419, 11,9 m/120 LED**. Granguirlandernes konkrete produkt og længdefordeling afventer.
+**Præciseret 03.12.2026:** Tagrenden på 15,00 m får 3 x 5 m **Sirius Easy-Line Connect Istapper 46517** (600 LED). Carportforkanten på 3,90-3,95 m får 1 x samme 5 m **46517** (200 LED). Der bruges **to startpakker 46700**, én til hver placering. Carportens **1,05-1,10 m overskud føres rundt om hjørnet langs sidetagrenden** efter ejerens bekræftelse; ingen afkortning. Fastgørelse kontrolleres ved montage. Begge lodrette carportsider er **murværk** (venstre 2,80 m, højre 2,20 m); **kun øverst er der træ**, og der er ingen stolper. Hoveddørens udvendige monteringsforløb er **5,50 m**. Hver lodret side får sin egen **46411, 7,9 m/80 LED**; hoveddøren får **46419, 11,9 m/120 LED**. Granguirlandernes konkrete produkt og længdefordeling afventer.
 
 Ens varenummer på begge istapforløb sikrer det valgte fælles produktudtryk. Varm hvid og nedhæng kontrolleres ved udpakning. Top-Line Iskrystal og almindelig Easy-Line Istapper 46430 udgår. De almindelige Easy-Line 46411/46419 bruges kun på granguirlanderne.
 
