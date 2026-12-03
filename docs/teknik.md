@@ -26,13 +26,13 @@ Dette er en **plan**, ikke en udført elinstallation eller en elektrikers projek
 
 Begge istapforløb bruger **præcis samme 46517**; hvert forløb har egen **46700**. Der er **1.080 LED og fem transformere** i alt. Fire transformere hører til carport/hoveddør. De almindelige Easy-Line 46411/46419 må ikke sammenkobles med Connect. Varm hvid er valgt; Colour Change-fjernbetjening købes ikke.
 
-Carportens forkant er 3,90 m målt, eventuelt 3,95 m langs skråkanten. Derfor er der **1,05-1,10 m overskud** på 5 m-kæden. Føring rundt om et hjørne er kun en mulighed; den skal afklares fysisk uden afkortning, klemning eller nedhæng over bilernes frie højde.
+Carportens forkant er 3,90 m målt, eventuelt 3,95 m langs skråkanten. Derfor er der **1,05-1,10 m overskud** på 5 m-kæden. Ejeren har bekræftet føring rundt om hjørnet langs sidetagrenden; kontrollér fastgørelse uden afkortning, klemning eller nedhæng over bilernes frie højde.
 
 **Begge lodrette sider er murværk; kun øverst er der træ. Ingen stolper.** Dette erstatter den tidligere beskrivelse af træ på højre lodrette side. Hoveddørens **5,50 m udvendige forløb** er styrende; den tidligere karmberegning på 5,28 m er ikke monteringsmålet. De gamle 2 x 2,7 m guirlande ved døren er for korte, ligesom 2,7 m er for kort til hele venstre 2,80 m.
 
 Nowel er udsolgt; Silvan-alternativet er ikke bekræftet købt. Granguirlandeprodukt, længdefordeling, murbeslag/plugs og pris afventer. Almindelig Easy-Line Istapper 46430, Top-Line Iskrystal og de tidligere glatte forkantskæder udgår af aktiv plan.
 
-Sirius er valgt til **1.241 kr.**, ikke bekræftet bestilt. NOUS A6Z er bestilt; tagrendekroge, Rancho bindetråd og Branford strips er købt. Dette ændrer ikke den åbne el-sikkerhedsstatus.
+Sirius er valgt til **1.290 kr.**, ikke bekræftet bestilt. NOUS A6Z er bestilt; tagrendekroge, Rancho bindetråd og Branford strips er købt. Dette ændrer ikke den åbne el-sikkerhedsstatus.
 
 ## Regel for ikke-afkortelige produkter
 
@@ -41,7 +41,7 @@ Sirius er valgt til **1.241 kr.**, ikke bekræftet bestilt. NOUS A6Z er bestilt;
 | Del | Mål | Valg eller åbent spørgsmål |
 | --- | ---: | --- |
 | Tagrende | 15,00 m | 3 x 5 m Connect 46517 + 46700 |
-| Carportforkant | 3,90-3,95 m | 1 x 5 m Connect 46517 + 46700; overskud 1,05-1,10 m uafklaret |
+| Carportforkant | 3,90-3,95 m | 1 x 5 m Connect 46517 + 46700; overskud 1,05-1,10 m langs sidetagrende |
 | Venstre granguirlande på murværk | 2,80 m | Guirlandealternativ afventer; egen 46411 |
 | Højre granguirlande på murværk | 2,20 m | Guirlandealternativ afventer; egen 46411 |
 | Hoveddør, udvendigt | 5,50 m | Guirlandealternativ afventer; egen 46419 |
@@ -63,9 +63,10 @@ NOUS A6Z er bestilt. MQTT/Zigbee2MQTT blev konstateret i den tilsluttede HA ved 
 flowchart TD
   U[Kontrolleret udendørs udtag] --> S[Et NOUS A6Z smart-stik]
   HA[Home Assistant via Zigbee2MQTT] -. samlet tænd/sluk .-> S
-  S --> R[Eksisterende kabelrække kun hvis godkendt]
-  R --> A[46700 til 3 x 46517 ved tagrende]
-  R --> B[Kontrolleret fordeling ved carport]
+  S --> P[Egnet udendørs hovedfordeler]
+  P --> R[Eksisterende kabelrække kun hvis godkendt]
+  R --> A[46700 plus 46702 til 3 x 46517 ved tagrende]
+  P --> B[Kontrolleret fordeling ved carport]
   B --> C[46700 til 1 x 46517 ved forkant]
   B --> D[Egen transformer til venstre 46411]
   B --> E[Egen transformer til højre 46411]
@@ -95,3 +96,7 @@ Skitsen er logisk, ikke en godkendt fysisk samling. Alle udtag skal verificeres 
 ## Vedligehold
 
 Inspektion før hver sæson, efter kraftig vind/regn og inden nedtagning. Registrér eventuelle fejl i GitHub Issues.
+
+## Præcisering af forsyningsvej
+
+Der er ét selvstændigt udendørs vægudtag ved indgangen, og to udtag under tagudhænget forsynes fra dette via den gamle kabelrække. Udtagene ligger cirka en tredjedel inde fra hver ende af tagrenden, dvs. cirka 5 m vandret til nærmeste ende. Én original Sirius Connect-forlænger 46702 på 5 m til 49 kr. tilføjes til facaden, så den planlagte tilledning bliver 10 m. Den faktiske kabelvej kontrolleres ved montage. Efter NOUS A6Z planlægges egnet udendørs fordeling med én gren til facaden og én til en central carportfordeler med plads til fire transformere. De tre almindelige Easy-Line-guirlandekæder bruger deres egne tilledninger; 46702 er kun til Connect. Den gamle kabelrække må ikke tilsluttes før faglig sikkerhedskontrol; alternativt etableres sikker erstatning. Fordeler, jordoverførsel, IP, RCD og faktiske kabellængder er ikke endeligt godkendt.
