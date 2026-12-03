@@ -1,6 +1,6 @@
 # Inventar og indkøb
 
-**Status registreret 03.12.2026 efter ejerens bekræftelser.** Købsdatoer og faktiske priser er ikke oplyst. Bestilt betyder ikke modtaget eller testet.
+**Status registreret 03.12.2026 efter ejerens bekræftelser.** Sirius-ordre og pris er bekræftet; øvrige købsdatoer og faktiske priser afventer. Bestilt betyder ikke modtaget eller testet.
 
 | År | Zone | Udstyr/model | Antal/længde | Status | Købt dato | Faktisk pris | Opbevaringssted | Teststatus |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -11,7 +11,7 @@
 
 ## Valgt eller uafklaret, ikke registreret som købt
 
-- Sirius: **4 x 46517**, **2 x 46700**, **2 x 46411** og **1 x 46419**; varesum **1.241 kr.** Ikke bekræftet bestilt. Se [indkøbslisten](indkoeb-2026.md).
+- Sirius: 10 varer bestilt 03.12.2026, samlet 1.161 kr. inkl. fragt; modtagelse og test afventer. Se [indkøbslisten](indkoeb-2026.md).
 - Nowel-granguirlander er udsolgt. Silvan-alternativ er ikke bekræftet købt; variant, længder og pris afventer.
 - Rustfri skrueøjer, skruekroge og plugs er ikke bekræftet købt. Begge lodrette sider er murværk; kun øverst er træ.
 - Kabler og strømfordeling afventer sikkerhedskontrol. Ingen montering eller HA-integration er bekræftet udført.
@@ -24,3 +24,14 @@ For hvert køb registreres:
 - Opbevaringssted, mål, installationstid og kendte fejl.
 
 Købsstatus føres også i [budget/budget.csv](../budget/budget.csv). Den gamle budgetreserve er ikke en dokumenteret betaling.
+
+## Sirius-ordre 03.12.2026
+
+| Model | Antal | Faktisk ordrebeløb kr. | Status |
+| --- | ---: | ---: | --- |
+| 46517 | 4 | 716,40 | Bestilt |
+| 46700 | 2 | 178,20 | Bestilt |
+| 46702 | 1 | 44,10 | Bestilt |
+| 46411 | 2 | 142,20 | Bestilt |
+| 46419 | 1 | 80,10 | Bestilt |
+| I alt inkl. fragt | 10 | 1.161,00 | Modtagelse afventer |
