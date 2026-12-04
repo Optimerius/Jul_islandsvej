@@ -12,7 +12,7 @@
 ## Valgt eller uafklaret, ikke registreret som købt
 
 - Sirius: 10 varer bestilt 03.12.2026, samlet 1.161 kr. inkl. fragt; modtagelse og test afventer. Se [indkøbslisten](indkoeb-2026.md).
-- Nowel-granguirlander er udsolgt. Silvan-alternativ er ikke bekræftet købt; variant, længder og pris afventer.
+- Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet.
 - Rustfri skrueøjer, skruekroge og plugs er ikke bekræftet købt. Begge lodrette sider er murværk; kun øverst er træ.
 - Kabler og strømfordeling afventer sikkerhedskontrol. Ingen montering eller HA-integration er bekræftet udført.
 
