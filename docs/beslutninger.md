@@ -26,7 +26,7 @@ Ejeren bekræfter, at kameraet får strøm fra LAN/PoE og ikke via kabelrækken.
 
 - Sikker adgang til tagrenden og faktiske kabelføringsveje.
 - Montage af 1,05-1,10 m overskydende carport-istapper langs sidetagrenden; placering er afklaret.
-- Granguirlandealternativ efter udsolgt Nowel: produkt, pris og længdefordeling til 2,80 m, 2,20 m og hoveddør udvendig 5,50 m. Silvan-køb er ikke bekræftet.
+- Guirlander købt; længdefordeling og pris afventer.
 - Rustfri murbeslag/plugs til begge lodrette sider og træbeslag kun øverst; endelige antal og pris.
 - Eksisterende kabelrækkes sikkerhed, jord/Type K/Schuko, RCD/HPFI, IP med stik samlet, tilstand og fælles fødepunkt.
 - NOUS A6Z-modtagelse, Zigbee2MQTT-parring, udendørs rækkevidde og automatisk genstart af alle lysforløb.
@@ -46,7 +46,7 @@ Registrér væsentlige ændringer her med dato og konsekvens for økonomi, tid o
 - Begge lodrette sider er **murværk**, venstre 2,80 m og højre 2,20 m. Kun øverst er der træ. Ingen stolper. Dette erstatter oplysningen om træbeklædning på højre lodrette side.
 - Hoveddørens udvendige monteringsforløb er **5,50 m**; dette er styrende frem for den tidligere 5,28 m karmberegning. To guirlander på 2,7 m dækker ikke 5,50 m.
 - Købt: **100 tagrendekroge i Silvan, Rancho bindetråd 40 m og Branford strips 150 stk.** **NOUS A6Z, 1 stk., er bestilt**. Faktiske priser og købsdatoer er ikke oplyst; montering/parring er ikke bekræftet.
-- **Nowel er udsolgt**; alternativ fra Silvan er ikke bekræftet købt. Konkret guirlandeprodukt, længder og pris afventer.
+- Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet.
 - **Sirius 1.290 kr.** = 796 + 198 + 158 + 89 + 49. Samlet betinget projektbudget **2.312 kr.**, rest **188 kr.** ved uændrede øvrige reserver. Faktiske betalinger, guirlandealternativ, beslag og eventuel el-udbedring kan ændre totalen.
 
 Registreringsdatoen ovenfor er dato for denne repository-opdatering, ikke en dokumenteret købsdato. Bestilt udstyr er ikke en godkendelse af eksisterende strømforsyning. Alle åbne el-sikkerhedsforhold består.
@@ -58,3 +58,7 @@ Der er ét selvstændigt udendørs vægudtag ved indgangen, og to udtag under ta
 ## Bekræftet køb 03.12.2026
 
 Sirius: alle 10 planlagte varer bestilt til 1.161 kr. inkl. gratis fragt, 129 kr. under planprisen 1.290 kr. Revideret projektskøn 2.312 kr. med uændrede øvrige reserver; rest 188 kr. Modtagelse og test afventer. Ordrenummer og kvittering holdes privat.
+
+## Købsstatus 04.12.2026
+
+Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet. Sort udendørs elektrisk materiel fastholdes; endelig fordeler og sikkerhedskontrol afventer.
