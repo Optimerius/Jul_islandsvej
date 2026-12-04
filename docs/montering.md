@@ -12,9 +12,9 @@
 - [x] Placering af overskud fra carportens Connect 46517 afklaret: 1,05-1,10 m langs sidetagrenden.
 - [ ] Montér overskuddet uden afkortning med egnede tagrendekroge.
 - [ ] Kontrollér facadens 10 m tilledning (46700 + 46702) og carportens øvrige 5 m tilledninger.
-- [ ] Vælg guirlandealternativ: Nowel er udsolgt, Silvan er ikke bekræftet købt. Dørens 5,50 m kan ikke dækkes af 2 x 2,7 m.
+- [x] Guirlander købt 04.12.2026; antal, længder og egnethed kontrolleres før montage.
 
-Købt: tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m), Branford strips (150 stk.). Egnethed og endelige beslag er ikke dermed afklaret. Rustfri beslag/plugs er ikke bekræftet købt.
+Købt: tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m), Branford strips (150 stk.). Egnethed og endelige beslag er ikke dermed afklaret. Rustfri beslag er ikke bekræftet købt. Plugs er udtrykkeligt ikke købt pr. 04.12.2026.
 
 ## Test og opsætning
 
