@@ -13,7 +13,7 @@
 
 - Sirius: 10 varer bestilt 03.12.2026, samlet 1.161 kr. inkl. fragt; modtagelse og test afventer. Se [indkøbslisten](indkoeb-2026.md).
 - Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet.
-- Rustfri skrueøjer, skruekroge og plugs er ikke bekræftet købt. Begge lodrette sider er murværk; kun øverst er træ.
+- Rustfri skrueøjer og skruekroge er ikke bekræftet købt. Ejeren har 04.12.2026 udtrykkeligt bekræftet, at plugs ikke er købt. Begge lodrette sider er murværk; kun øverst er træ.
 - Kabler og strømfordeling afventer sikkerhedskontrol. Ingen montering eller HA-integration er bekræftet udført.
 
 For hvert køb registreres:
