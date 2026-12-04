@@ -89,7 +89,7 @@ Varenumre, tilledninger og alle mærkedata kontrolleres mod vejledning/typeskilt
 
 **Fem transformere i alt, fire i carport/hoveddør.** 1.080 LED er en optælling, ikke en effektmåling. Den tidligere beregning på 38,4 W er ikke gældende for denne kurv; samlet netforbrug og dimensioneringsgrundlag afventer typeskilte, vejledninger og kontrol af den faktiske installation. Jord, vandbeskyttelse, varme og fysisk plads til alle transformere er fortsat uafklaret.
 
-Carportforkantens **1,05-1,10 m overskud føres langs sidetagrenden** uden afkortning; ejeren har bekræftet placeringen. Begge lodrette sider er murværk, kun øverst er træ. Guirlandeprodukt og Silvan-køb er ikke bekræftet; Nowel er udsolgt. Dette ændrer ikke behovet for fire separate carportforsyninger.
+Carportforkantens **1,05-1,10 m overskud føres langs sidetagrenden** uden afkortning; ejeren har bekræftet placeringen. Begge lodrette sider er murværk, kun øverst er træ. Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet. Dette ændrer ikke behovet for fire separate carportforsyninger.
 
 ### Kabelrutetjek før indkøb
 
