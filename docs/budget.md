@@ -4,38 +4,21 @@ Dato for grundbudget: 2026-11-01. Konkret produktshortlist opdateret 2026-11-20.
 
 ## 2026, loft 2.500 kr.
 
-**Revideret 03.12.2026:** Samme Sirius Easy-Line Connect Istapper **46517** på tagrende (3 stk.) og carportforkant (1 stk.). To startpakker **46700** og én Connect-forlænger **46702**. To **46411** til lodrette sider og én **46419** til hoveddør. Sirius-planprisen var **1.290 kr.**; bekræftet ordre 03.12.2026 er **1.161 kr.** inkl. gratis fragt efter 10 % rabat.
+| Forhandler | Varer | Varer kr. | Fragt kr. | I alt kr. | Status |
+| --- | --- | ---: | ---: | ---: | --- |
+| Sirius | 10 varer jf. lysplan | 1161 | 0 | 1161 | Afsendt 04.12 |
+| CS MEGASTORE | 1 NOUS A6Z | 192 | 45 | 237 | Betalt og afsendt 04.12 |
+| Birger A. Handel | 30 A2 øskner 305440040; 20 A2 kroge 211033040 | 400 | 68 | 468 | Ordrebekræftet |
+| avXperten | 100 Fischer DuoPower 6x30, ID 137589 | 73 | 38 | 111 | Bestillingskvittering |
+| avXperten | Goobay 5 m Schuko kabel ID 14226; 10 mm clips ID 86964 | 215 | 39 | 254 | Bestillingskvittering |
+| AV-Cables | 1 sort 6-udtags IP44 stikdåse, 3 m | 159 | 49 | 208 | Ordrebekræftet |
+| **Samlet** | | **2200** | **239** | **2439** | |
 
-| Post | Betinget budget kr. |
-| --- | ---: |
-| 3 x 46517 Connect Istapper 5 m til tagrende | 597 |
-| 1 x 46700 startpakke til tagrende | 99 |
-| 1 x 46517 Connect Istapper 5 m til carport | 199 |
-| 1 x 46700 startpakke til carport | 99 |
-| 2 x 46411 Easy-Line 7,9 m/80 LED til lodrette sider | 158 |
-| 1 x 46419 Easy-Line 11,9 m/120 LED til hoveddør | 89 |
-| 1 x 46702 Connect-forlænger 5 m til facade | 49 |
-| **Sirius-delsum, plan** | **1.290** |
-| **Sirius-delsum, faktisk ordre (anvendes i skøn)** | **1.161** |
-| Granguirlander, købt; faktisk pris afventer | 196 |
-| NOUS A6Z, bestilt; gammel reserve, faktisk pris ukendt | 299 |
-| Tagrendekroge, 100 stk. købt i Silvan; gammel reserve | 76 |
-| Monteringsmaterialer inkl. købt Rancho bindetråd og Branford strips | 80 |
-| Øvrige kabler, kun efter kontrol | 200 |
-| Egnet beskyttelse til forbindelser | 100 |
-| Fragt/uforudset | 200 |
-| **Samlet betinget budgetskøn** | **2.312** |
-| **Rest til 2.500 kr.-rammen** | **188** |
+Dokumenterede ordrebeløb pr. 04.12.2026: 2.439 kr. inkl. fragt (Sirius 1.161; NOUS 237; Birger A. Handel 468; avXperten 111 + 254; AV-Cables 208). Heraf 239 kr. fragt. Rest til budgetloftet er 61 kr. før allerede købte varer med ukendt pris og eventuelle yderligere elindkøb. avXperten har kvitteret for bestillingerne, men endelig ordrebekræftelse afventer. Sirius og NOUS er afsendt; øvrige leverancer ikke bekræftet modtaget.
 
-CSV indeholder kun de enkelte budgetposter; Sirius-delsummen ovenfor må ikke tælles en ekstra gang. Beregning: 1.161 + 196 + 299 + 76 + 80 + 200 + 100 + 200 = **2.312 kr.**, dvs. 99 kr. mere end det tidligere skøn på 2.213 kr.
+Ukendte priser: granguirlander, tagrendekroge, bindetråd og strips. Historiske reserver for disse er henholdsvis 196, 76 og samlet 80 kr.; hvis de anvendes som foreløbige skøn, bliver deltotalen 2.791 kr. før hovedfordeler, eventuel beskyttelsesboks og el-udbedring. Det er 291 kr. over loftet, ikke en endelig prognose. Den tidligere prognose på 2.312 kr. er erstattet. Oprindelige budgetposter bevares i CSV; dokumenterede ordrebeløb er ikke nødvendigvis hævet endnu. Ingen dobbeltregning af fragt.
 
-Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (150 stk.) er købt; NOUS A6Z (1 stk.) er bestilt. Faktiske priser og købsdatoer er ikke oplyst. Sirius er bestilt 03.12.2026 for 1.161 kr. inkl. fragt; modtagelse afventer. Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet. Montering og HA-integration er ikke bekræftet udført.
-
-Sirius-ordrens beløb er registreret i `faktisk_kr`; øvrige felter er fortsat tomme. De købte monteringsvarer tælles kun i de eksisterende reserver, uden yderligere dobbeltpostering. Reserven på 80 kr. er ikke verificeret til at dække både de købte materialer og manglende rustfri beslag/plugs.
-
-Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet. De 196 kr. bevares som budgetreserve indtil faktisk pris oplyses. Begge lodrette sider er murværk; kun øverst er træ.
-
-**Skønnet er hverken en komplet checkout-pris eller resterende betalingsbehov.** Sirius-fragt og rabat er bekræftet; øvrig fragt/rabatter er ikke bekræftet; eventuel elektriker, udbedring af gammel kabelføring, dyrere guirlander og ekstra monteringsbeslag kan ændre beløbet. Carportens **1,05-1,10 m overskud** føres langs sidetagrenden uden afkortning. Alle el-sikkerhedsforbehold i [strømfordelingsplanen](stroemfordeling-2026.md) består. [Se produktliste og status](indkoeb-2026.md).
+To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontrol. Den bestilte seksvejs fordeler er tiltænkt carportens fire transformere, men pasform, IP i samlet tilstand, jord, RCD og gammel kabelrække er ikke godkendt. Beskyttelsesboks er ikke bestilt. Ingen montage eller HA-test er bekræftet.
 
 ## 2027, foreløbig 3.500 kr.
 
