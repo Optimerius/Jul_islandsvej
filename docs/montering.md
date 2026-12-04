@@ -8,13 +8,13 @@
 - [ ] Gennemgå vægudtag og begge afhængige udtag under udhænget og RCD-beskyttelse.
 - [ ] Undersøg, om egnede udendørs Zigbee-enheder kan nås fra HA.
 - [ ] Vælg **ens varmhvidt** lys, afklar IP-klassifikation og strømforsyningskrav.
-- [ ] Lav placeringstegning af de to fysiske dekorationsområder med ét fælles NOUS A6Z (bestilt, ikke bekræftet parret).
+- [ ] Lav placeringstegning af de to fysiske dekorationsområder med ét fælles NOUS A6Z (afsendt, ikke bekræftet parret).
 - [x] Placering af overskud fra carportens Connect 46517 afklaret: 1,05-1,10 m langs sidetagrenden.
 - [ ] Montér overskuddet uden afkortning med egnede tagrendekroge.
 - [ ] Kontrollér facadens 10 m tilledning (46700 + 46702) og carportens øvrige 5 m tilledninger.
 - [x] Guirlander købt 04.12.2026; antal, længder og egnethed kontrolleres før montage.
 
-Købt: tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m), Branford strips (150 stk.). Egnethed og endelige beslag er ikke dermed afklaret. Rustfri beslag er ikke bekræftet købt. Plugs er udtrykkeligt ikke købt pr. 04.12.2026.
+Købt: tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m), Branford strips (150 stk.). Egnethed og endelige beslag er ikke dermed afklaret. 30 rustfri øskner, 20 åbne kroge og 100 Fischer DuoPower 6 x 30 plugs er bestilt 04.12.2026. Modtagelse og fysisk egnethed afventer.
 
 ## Test og opsætning
 
