@@ -1,19 +1,19 @@
 # Inventar og indkøb
 
-**Status registreret 03.12.2026 efter ejerens bekræftelser.** Sirius-ordre og pris er bekræftet; øvrige købsdatoer og faktiske priser afventer. Bestilt betyder ikke modtaget eller testet.
+**Status 04.12.2026:** Afstemt mod bestillingsmails og faktura. Bestilt eller afsendt betyder ikke modtaget eller testet.
 
 | År | Zone | Udstyr/model | Antal/længde | Status | Købt dato | Faktisk pris | Opbevaringssted | Teststatus |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
 | 2026 | A | Tagrendekroge, Silvan | 100 stk. | Købt | Ikke oplyst | | Ikke oplyst | Ikke dokumenteret |
 | 2026 | B | Rancho bindetråd | 40 m | Købt | Ikke oplyst | | Ikke oplyst | Ikke dokumenteret |
 | 2026 | B | Branford strips | 150 stk. | Købt | Ikke oplyst | | Ikke oplyst | Ikke dokumenteret |
-| 2026 | A+B | NOUS A6Z | 1 stk. | Bestilt; modtagelse ikke bekræftet | Ikke oplyst | | Ikke oplyst | Parring/rækkevidde og el-egnethed afventer |
+| 2026 | A+B | NOUS A6Z | 1 stk. | Afsendt; modtagelse afventer | Faktura 04.12.2026 | 192 kr. ekskl. fragt | Ikke oplyst | Parring/rækkevidde og el-egnethed afventer |
 
-## Valgt eller uafklaret, ikke registreret som købt
+## Øvrigt inventar og åbne punkter
 
 - Sirius: 10 varer bestilt 03.12.2026, samlet 1.161 kr. inkl. fragt; modtagelse og test afventer. Se [indkøbslisten](indkoeb-2026.md).
 - Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet.
-- Rustfri skrueøjer og skruekroge er ikke bekræftet købt. Ejeren har 04.12.2026 udtrykkeligt bekræftet, at plugs ikke er købt. Begge lodrette sider er murværk; kun øverst er træ.
+- Rustfri skrueøjer, skruekroge og plugs er nu bestilt 04.12.2026. Begge lodrette sider er murværk; kun øverst er træ.
 - Kabler og strømfordeling afventer sikkerhedskontrol. Ingen montering eller HA-integration er bekræftet udført.
 
 For hvert køb registreres:
@@ -29,9 +29,23 @@ Købsstatus føres også i [budget/budget.csv](../budget/budget.csv). Den gamle 
 
 | Model | Antal | Faktisk ordrebeløb kr. | Status |
 | --- | ---: | ---: | --- |
-| 46517 | 4 | 716,40 | Bestilt |
-| 46700 | 2 | 178,20 | Bestilt |
-| 46702 | 1 | 44,10 | Bestilt |
-| 46411 | 2 | 142,20 | Bestilt |
-| 46419 | 1 | 80,10 | Bestilt |
+| 46517 | 4 | 716,40 | Afsendt |
+| 46700 | 2 | 178,20 | Afsendt |
+| 46702 | 1 | 44,10 | Afsendt |
+| 46411 | 2 | 142,20 | Afsendt |
+| 46419 | 1 | 80,10 | Afsendt |
 | I alt inkl. fragt | 10 | 1.161,00 | Modtagelse afventer |
+
+## Ordreoversigt 04.12.2026
+
+| Forhandler | Varer | Varer kr. | Fragt kr. | I alt kr. | Status |
+| --- | --- | ---: | ---: | ---: | --- |
+| Sirius | 10 varer jf. lysplan | 1161 | 0 | 1161 | Afsendt 04.12 |
+| CS MEGASTORE | 1 NOUS A6Z | 192 | 45 | 237 | Betalt og afsendt 04.12 |
+| Birger A. Handel | 30 A2 øskner 305440040; 20 A2 kroge 211033040 | 400 | 68 | 468 | Ordrebekræftet |
+| avXperten | 100 Fischer DuoPower 6x30, ID 137589 | 73 | 38 | 111 | Bestillingskvittering |
+| avXperten | Goobay 5 m Schuko kabel ID 14226; 10 mm clips ID 86964 | 215 | 39 | 254 | Bestillingskvittering |
+| AV-Cables | 1 sort 6-udtags IP44 stikdåse, 3 m | 159 | 49 | 208 | Ordrebekræftet |
+| **Samlet** | | **2200** | **239** | **2439** | |
+
+To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontrol. Den bestilte seksvejs fordeler er tiltænkt carportens fire transformere, men pasform, IP i samlet tilstand, jord, RCD og gammel kabelrække er ikke godkendt. Beskyttelsesboks er ikke bestilt. Ingen montage eller HA-test er bekræftet.
