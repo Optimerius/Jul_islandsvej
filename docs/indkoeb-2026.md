@@ -1,6 +1,6 @@
 # Indkøbsliste og status 2026
 
-**Opdateret 03.12.2026 efter ejerens seneste beslutning.** Priserne nedenfor er de aftalte planpriser fra samtalen, ikke en ny kontrol af dagspriser, lager eller checkout.
+**Opdateret 04.12.2026 efter ejerens seneste beslutning.** Priserne nedenfor er de aftalte planpriser fra samtalen, ikke en ny kontrol af dagspriser, lager eller checkout.
 
 ## Valgt lysdesign
 
@@ -35,7 +35,7 @@ Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (1
 | NOUS A6Z | 1 stk. | Bestilt, modtagelse/parring ikke bekræftet | 299 kr. reserve; faktisk pris ukendt |
 | Nowel granguirlande, 2,7 m | Tidligere forslag: 4 stk. | Udsolgt; udgår af aktiv indkøbsliste | 196 kr. bevares kun som foreløbig guirlandereserve |
 | Granguirlander | Antal og længder afventer | Købt 04.12.2026 | Faktisk pris afventer; thansen var valgt |
-| Rustfri skrueøjer/skruekroge og plugs | Foreløbigt 30 skrueøjer, 20 skruekroge, 35-40 plugs | Ikke bekræftet købt; antal/type skal kontrolleres mod murværk og træ øverst | Dækning i monteringsreserve ikke verificeret |
+| Rustfri skrueøjer/skruekroge og plugs | Foreløbigt 30 skrueøjer, 20 skruekroge, 35-40 plugs | Ikke købt (plugs udtrykkeligt afkræftet 04.12.2026); antal/type skal kontrolleres mod murværk og træ øverst | Dækning i monteringsreserve ikke verificeret |
 | Kabler | Efter opmåling og sikkerhedskontrol | Afventer | 200 kr. reserve |
 | Forbindelsesbeskyttelse | Efter fysisk kontrol | Afventer | 100 kr. reserve |
 | Øvrig fragt/uforudset | Afventer | Reserve | 200 kr. |
@@ -50,3 +50,7 @@ Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (1
 4. Den eksisterende kabelrækkes jordføring og udendørs egnethed er fortsat uafklaret. Kontrollér Type K/Schuko, beskyttelsesjord, RCD/HPFI, IP med stik samlet, kabeltilstand og alle endepunkter før brug. Ved tvivl anvendes kompetent elektriker. Det bestilte NOUS-stik godkender ikke den øvrige installation.
 5. Test at alle fem lysforløb tænder igen efter afbrydelse via NOUS A6Z; genstart og HA-rækkevidde er ikke dokumenteret.
 6. Genkontrollér pris, lager, fragt og produktvejledninger ved bestilling. Ingen nye dekorationszoner i 2026.
+
+## Resterende online-indkøb, 04.12.2026
+
+Foreløbige kandidater fra samtalen, ikke bestilt eller genverificeret: Birger A. Handel A2 skrueøjer 305440040 (30 stk., 240 kr.) og skruekroge 211033040 (20 stk., 160 kr.); 35-40 kompatible plugs mangler også. Sort Inline IP44 6-udtags fordeler (159 kr.), Goobay 5 m udendørs kabel (189 kr.) og kabelclips (26 kr.) er kandidater, ikke godkendte valg. D-Line boks (279 kr.) afventes. De første tre prisposter udgør 559 kr. uden plugs, fragt eller øvrige kabler. Hovedfordeling til to grene og plads til fire carporttransformere skal fortsat afklares. Ingen ny ordre registreret.
