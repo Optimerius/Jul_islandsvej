@@ -1,6 +1,6 @@
 # Strømfordeling og kabelplan, julelys 2026
 
-**Opdateret 03.12.2026:** NOUS A6Z er bestilt, men modtagelse, parring og installation er ikke bekræftet. Sirius-ordren er bekræftet 03.12.2026 til 1.161 kr. inkl. fragt; modtagelse afventer. Købsstatus er adskilt fra sikkerhedsgodkendelse.
+**Opdateret 04.12.2026:** Sirius og NOUS A6Z er afsendt. To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontrol. Den bestilte seksvejs fordeler er tiltænkt carportens fire transformere, men pasform, IP i samlet tilstand, jord, RCD og gammel kabelrække er ikke godkendt. Beskyttelsesboks er ikke bestilt. Ingen montage eller HA-test er bekræftet. Goobay 5 m Schuko kabel og 10 mm clips er bestilt; endelig avXperten-bekræftelse afventer. Købsstatus er adskilt fra sikkerhedsgodkendelse.
 
 **Status: fælles tænd/sluk med ét smart-stik er valgt som design 23.11.2026, betinget af sikkerhedskontrol. Den gamle kabelføring er IKKE godkendt til brug endnu.**
 Udtag og kabler er vurderet ud fra fotos, ikke fysisk/el-teknisk inspiceret. Offentligt repository: ingen præcis placering, ledningsdiagram over husets faste installation eller personfølsomme oplysninger.
@@ -50,7 +50,7 @@ Konsekvens: Én HA-enhed styrer alt samtidig. Zonerne A og B er stadig **fysiske
 - Sikkerhedsstyrelsen, overførsel af jord mellem danske udtag og sidejord: https://www.sik.dk/privat/gor-det-sikkert/el/brug-elprodukter-sikkert/hvilke-elprodukter-ma-du-selv-slutte-eller-koble
 - NOUS A6Z Zigbee2MQTT: https://www.zigbee2mqtt.io/devices/A6Z.html
 
-**Status: Eksisterende strømfordeling er ikke godkendt til brug; konkret fordeler/boks og kabler er ikke godkendt til indkøb. NOUS A6Z er bestilt, men ingen verificering af eksisterende elanlægs sikkerhed er foretaget af elektriker.**
+**Status: Eksisterende strømfordeling er ikke godkendt til brug; seksvejs fordeler og 5 m kabel er bestilt, men ikke godkendt til brug. NOUS A6Z er bestilt, men ingen verificering af eksisterende elanlægs sikkerhed er foretaget af elektriker.**
 
 
 ## Alternativ/fallback: 2 separate HA-zoner (tidligere dispositionsplan)
@@ -151,7 +151,7 @@ Links:
 
 ## Beslutning og næste praktiske kontrol
 
-**Dispositionsvalg:** Ét fælles NOUS A6Z er valgt og bestilt. En egnet fordeling til fire carport-transformere er fortsat nødvendig, **men den konkrete stikdåse/boks er IKKE godkendt**. Diagrammet med to HA-zoner ovenfor er alene fallback. Valg af forsyningskabel og endelig pris afventer disse kontrolpunkter:
+**Dispositionsvalg:** Ét fælles NOUS A6Z er valgt og afsendt. En egnet fordeling til fire carport-transformere er fortsat nødvendig, **men den konkrete stikdåse/boks er IKKE godkendt**. Diagrammet med to HA-zoner ovenfor er alene fallback. Valg af forsyningskabel og endelig pris afventer disse kontrolpunkter:
 
 - [ ] Et billede af **selve hvert udendørs strømudtag**, så stiktype, klaplåg og plads kan vurderes.
 - [ ] Mål kabelføringsveje fra det foreslåede samlepunkt til hver kædes start (fem ruter ovenfor).
@@ -160,7 +160,7 @@ Links:
 - [ ] Godkend sikker placering, varmeforhold, ophæng og evt. kabelboksens pakninger.
 - [ ] Revider budget og produktliste, når kabelbehov er kendt.
 
-**NOUS A6Z er bestilt. Sirius er bestilt; konkret strømfordeler/boks og øvrige kabler er ikke bekræftet bestilt. Ingen installation eller sikkerhedsgodkendelse er bekræftet udført.**
+**NOUS A6Z og Sirius er afsendt. Seksvejs fordeler og 5 m kabel er bestilt; hovedfordeler og boks er ikke bestilt. Ingen installation eller sikkerhedsgodkendelse er bekræftet udført.**
 
 ## Kontrol af eksisterende IKEA-smart-stik, 23.11.2026
 
@@ -173,3 +173,7 @@ Valgt design fastholdes: **ét udendørsgodkendt Zigbee-stik** foran sikkerhedsk
 Producentens kilder:
 - https://www.ikea.com/dk/da/manuals/tretakt-stikprop-smart__AA-2396101-2-2.pdf (dansk side 17-18)
 - https://www.ikea.com/dk/da/p/tretakt-stikprop-smart-80540349/
+
+## Bestilt fordeler 04.12.2026
+
+AV-Cables: sort 6-udtags IP44, 3 m, 159 kr. + 49 kr. fragt. Til carporten betinget af prøve med fire transformere. To-vejs hovedfordeler afventer. Ingen automatisk godkendelse af jord eller IP ved sammenkobling.
