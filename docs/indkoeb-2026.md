@@ -1,6 +1,6 @@
 # Indkøbsliste og status 2026
 
-**Opdateret 04.12.2026 efter ejerens seneste beslutning.** Priserne nedenfor er de aftalte planpriser fra samtalen, ikke en ny kontrol af dagspriser, lager eller checkout.
+**Opdateret 04.12.2026 efter ejerens seneste beslutning.** Sirius-tabellen viser historiske planpriser; ordreoversigten nedenfor er afstemt mod mails 04.12.2026.
 
 ## Valgt lysdesign
 
@@ -21,26 +21,25 @@ Almindelig Easy-Line Istapper 46430 og tidligere Top-Line-løsning udgår. Istap
 
 I alt **1.080 LED og fem transformere**: én til tagrenden, én til carportforkanten og tre til guirlanderne. Fire transformere hører til carport/hoveddør. Kontrollér typeskilte, kompatibilitet og de forventede 5 m tilledninger ved modtagelse. Varm hvid er valgt; Colour Change-fjernbetjening købes ikke.
 
-Ordrebekræftelse: 10 varer, 1.161 kr. inkl. moms og gratis fragt efter 10 % rabat (129 kr.). Tabellen viser de oprindelige planpriser. Øvrig fragtreserve bevares. Modtagelse afventer.
+Ordrebekræftelse: 10 varer, 1.161 kr. inkl. moms og gratis fragt efter 10 % rabat (129 kr.). Tabellen viser de oprindelige planpriser. Afsendt 04.12.2026; modtagelse afventer.
 
 ## Bekræftede indkøb og resterende varer
 
-Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (150 stk.) er købt; NOUS A6Z (1 stk.) er bestilt. Faktiske priser og købsdatoer er ikke oplyst. Sirius er bestilt 03.12.2026 for 1.161 kr. inkl. fragt; modtagelse afventer. Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet. Montering og HA-integration er ikke bekræftet udført.
+Tagrendekroge (100 stk.), bindetråd (40 m), strips (150 stk.) og granguirlander er købt; faktiske priser afventer.
 
-| Produkt | Antal/længde | Status | Budgetbehandling |
-| --- | --- | --- | --- |
-| Tagrendekroge, Silvan | 100 stk. | Købt | Tidligere reserve 76 kr.; faktisk pris ukendt |
-| Rancho bindetråd | 40 m | Købt | Indgår i samlet monteringsreserve 80 kr.; faktisk pris ukendt |
-| Branford strips | 150 stk. | Købt | Samme monteringsreserve; faktisk pris ukendt |
-| NOUS A6Z | 1 stk. | Bestilt, modtagelse/parring ikke bekræftet | 299 kr. reserve; faktisk pris ukendt |
-| Nowel granguirlande, 2,7 m | Tidligere forslag: 4 stk. | Udsolgt; udgår af aktiv indkøbsliste | 196 kr. bevares kun som foreløbig guirlandereserve |
-| Granguirlander | Antal og længder afventer | Købt 04.12.2026 | Faktisk pris afventer; thansen var valgt |
-| Rustfri skrueøjer/skruekroge og plugs | Foreløbigt 30 skrueøjer, 20 skruekroge, 35-40 plugs | Ikke købt (plugs udtrykkeligt afkræftet 04.12.2026); antal/type skal kontrolleres mod murværk og træ øverst | Dækning i monteringsreserve ikke verificeret |
-| Kabler | Efter opmåling og sikkerhedskontrol | Afventer | 200 kr. reserve |
-| Forbindelsesbeskyttelse | Efter fysisk kontrol | Afventer | 100 kr. reserve |
-| Øvrig fragt/uforudset | Afventer | Reserve | 200 kr. |
+| Forhandler | Varer | Varer kr. | Fragt kr. | I alt kr. | Status |
+| --- | --- | ---: | ---: | ---: | --- |
+| Sirius | 10 varer jf. lysplan | 1161 | 0 | 1161 | Afsendt 04.12 |
+| CS MEGASTORE | 1 NOUS A6Z | 192 | 45 | 237 | Betalt og afsendt 04.12 |
+| Birger A. Handel | 30 A2 øskner 305440040; 20 A2 kroge 211033040 | 400 | 68 | 468 | Ordrebekræftet |
+| avXperten | 100 Fischer DuoPower 6x30, ID 137589 | 73 | 38 | 111 | Bestillingskvittering |
+| avXperten | Goobay 5 m Schuko kabel ID 14226; 10 mm clips ID 86964 | 215 | 39 | 254 | Bestillingskvittering |
+| AV-Cables | 1 sort 6-udtags IP44 stikdåse, 3 m | 159 | 49 | 208 | Ordrebekræftet |
+| **Samlet** | | **2200** | **239** | **2439** | |
 
-**Betinget samlet 2026-skøn: 2.312 kr.; rest til 2.500 kr.: 188 kr.** Dette er hele projektets skøn inklusive købte/bestilte poster til deres gamle reserver, ikke beløbet der mangler at blive betalt. Sirius-beløbet er registreret; øvrige faktiske betalinger afventer. Se [budget](budget.md) og [CSV](../budget/budget.csv).
+Dokumenterede ordrebeløb pr. 04.12.2026: 2.439 kr. inkl. fragt (Sirius 1.161; NOUS 237; Birger A. Handel 468; avXperten 111 + 254; AV-Cables 208). Heraf 239 kr. fragt. Rest til budgetloftet er 61 kr. før allerede købte varer med ukendt pris og eventuelle yderligere elindkøb. avXperten har kvitteret for bestillingerne, men endelig ordrebekræftelse afventer. Sirius og NOUS er afsendt; øvrige leverancer ikke bekræftet modtaget.
+
+To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontrol. Den bestilte seksvejs fordeler er tiltænkt carportens fire transformere, men pasform, IP i samlet tilstand, jord, RCD og gammel kabelrække er ikke godkendt. Beskyttelsesboks er ikke bestilt. Ingen montage eller HA-test er bekræftet.
 
 ## Afklares før resterende indkøb og montering
 
@@ -51,6 +50,6 @@ Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (1
 5. Test at alle fem lysforløb tænder igen efter afbrydelse via NOUS A6Z; genstart og HA-rækkevidde er ikke dokumenteret.
 6. Genkontrollér pris, lager, fragt og produktvejledninger ved bestilling. Ingen nye dekorationszoner i 2026.
 
-## Resterende online-indkøb, 04.12.2026
+## Beslag og næste kontrol
 
-Foreløbige kandidater fra samtalen, ikke bestilt eller genverificeret: Birger A. Handel A2 skrueøjer 305440040 (30 stk., 240 kr.) og skruekroge 211033040 (20 stk., 160 kr.); 35-40 kompatible plugs mangler også. Sort Inline IP44 6-udtags fordeler (159 kr.), Goobay 5 m udendørs kabel (189 kr.) og kabelclips (26 kr.) er kandidater, ikke godkendte valg. D-Line boks (279 kr.) afventes. De første tre prisposter udgør 559 kr. uden plugs, fragt eller øvrige kabler. Hovedfordeling til to grene og plads til fire carporttransformere skal fortsat afklares. Ingen ny ordre registreret.
+Øskner 4,4 x 40 mm og Fischer DuoPower 6 x 30 mm er bestilt til murværk; åbne kroge er tiltænkt træværk. Kontroller faktisk gevind, underlag og fastgørelse før montage. Kabelclipsenes udendørs egnethed afventer. Ingen yderligere indkøb før kontrol af strømfordelingen.
