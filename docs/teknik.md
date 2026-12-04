@@ -30,7 +30,7 @@ Carportens forkant er 3,90 m målt, eventuelt 3,95 m langs skråkanten. Derfor e
 
 **Begge lodrette sider er murværk; kun øverst er der træ. Ingen stolper.** Dette erstatter den tidligere beskrivelse af træ på højre lodrette side. Hoveddørens **5,50 m udvendige forløb** er styrende; den tidligere karmberegning på 5,28 m er ikke monteringsmålet. De gamle 2 x 2,7 m guirlande ved døren er for korte, ligesom 2,7 m er for kort til hele venstre 2,80 m.
 
-Nowel er udsolgt; Silvan-alternativet er ikke bekræftet købt. Granguirlandeprodukt, længdefordeling, murbeslag/plugs og pris afventer. Almindelig Easy-Line Istapper 46430, Top-Line Iskrystal og de tidligere glatte forkantskæder udgår af aktiv plan.
+Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet. Længdefordeling, murbeslag/plugs og faktisk guirlandepris afventer. Almindelig Easy-Line Istapper 46430, Top-Line Iskrystal og de tidligere glatte forkantskæder udgår af aktiv plan.
 
 Sirius er bestilt til **1.161 kr.** inkl. fragt; modtagelse afventer. NOUS A6Z er bestilt; tagrendekroge, Rancho bindetråd og Branford strips er købt. Dette ændrer ikke den åbne el-sikkerhedsstatus.
 
@@ -42,9 +42,9 @@ Sirius er bestilt til **1.161 kr.** inkl. fragt; modtagelse afventer. NOUS A6Z e
 | --- | ---: | --- |
 | Tagrende | 15,00 m | 3 x 5 m Connect 46517 + 46700 |
 | Carportforkant | 3,90-3,95 m | 1 x 5 m Connect 46517 + 46700; overskud 1,05-1,10 m langs sidetagrende |
-| Venstre granguirlande på murværk | 2,80 m | Guirlandealternativ afventer; egen 46411 |
-| Højre granguirlande på murværk | 2,20 m | Guirlandealternativ afventer; egen 46411 |
-| Hoveddør, udvendigt | 5,50 m | Guirlandealternativ afventer; egen 46419 |
+| Venstre granguirlande på murværk | 2,80 m | Guirlander købt; længdefordeling afventer; egen 46411 |
+| Højre granguirlande på murværk | 2,20 m | Guirlander købt; længdefordeling afventer; egen 46411 |
+| Hoveddør, udvendigt | 5,50 m | Guirlander købt; længdefordeling afventer; egen 46419 |
 
 - Sikker adgang/højde til tagrenden: `AFVENTER`.
 - Faktiske kabelføringsveje og tilledningslængder: `AFVENTER`.
