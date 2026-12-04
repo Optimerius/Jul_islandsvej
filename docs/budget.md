@@ -17,7 +17,7 @@ Dato for grundbudget: 2026-11-01. Konkret produktshortlist opdateret 2026-11-20.
 | 1 x 46702 Connect-forlænger 5 m til facade | 49 |
 | **Sirius-delsum, plan** | **1.290** |
 | **Sirius-delsum, faktisk ordre (anvendes i skøn)** | **1.161** |
-| Granguirlandealternativ, gammel reserve uden bekræftet produkt/pris | 196 |
+| Granguirlander, købt; faktisk pris afventer | 196 |
 | NOUS A6Z, bestilt; gammel reserve, faktisk pris ukendt | 299 |
 | Tagrendekroge, 100 stk. købt i Silvan; gammel reserve | 76 |
 | Monteringsmaterialer inkl. købt Rancho bindetråd og Branford strips | 80 |
@@ -29,11 +29,11 @@ Dato for grundbudget: 2026-11-01. Konkret produktshortlist opdateret 2026-11-20.
 
 CSV indeholder kun de enkelte budgetposter; Sirius-delsummen ovenfor må ikke tælles en ekstra gang. Beregning: 1.161 + 196 + 299 + 76 + 80 + 200 + 100 + 200 = **2.312 kr.**, dvs. 99 kr. mere end det tidligere skøn på 2.213 kr.
 
-Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (150 stk.) er købt; NOUS A6Z (1 stk.) er bestilt. Faktiske priser og købsdatoer er ikke oplyst. Sirius er bestilt 03.12.2026 for 1.161 kr. inkl. fragt; modtagelse afventer. Nowel er udsolgt; Silvan-alternativet er ikke bekræftet købt. Montering og HA-integration er ikke bekræftet udført.
+Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m) og Branford strips (150 stk.) er købt; NOUS A6Z (1 stk.) er bestilt. Faktiske priser og købsdatoer er ikke oplyst. Sirius er bestilt 03.12.2026 for 1.161 kr. inkl. fragt; modtagelse afventer. Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet. Montering og HA-integration er ikke bekræftet udført.
 
 Sirius-ordrens beløb er registreret i `faktisk_kr`; øvrige felter er fortsat tomme. De købte monteringsvarer tælles kun i de eksisterende reserver, uden yderligere dobbeltpostering. Reserven på 80 kr. er ikke verificeret til at dække både de købte materialer og manglende rustfri beslag/plugs.
 
-Nowel er udsolgt. De 196 kr. er kun en bevaret planreserve til et alternativ; Silvan-produkt, antal, pris og længdefordeling er uafklaret. Hoveddørens udvendige **5,50 m** kræver mere end de gamle 2 x 2,7 m. Begge lodrette sider er murværk; kun øverst er træ.
+Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet. De 196 kr. bevares som budgetreserve indtil faktisk pris oplyses. Begge lodrette sider er murværk; kun øverst er træ.
 
 **Skønnet er hverken en komplet checkout-pris eller resterende betalingsbehov.** Sirius-fragt og rabat er bekræftet; øvrig fragt/rabatter er ikke bekræftet; eventuel elektriker, udbedring af gammel kabelføring, dyrere guirlander og ekstra monteringsbeslag kan ændre beløbet. Carportens **1,05-1,10 m overskud** føres langs sidetagrenden uden afkortning. Alle el-sikkerhedsforbehold i [strømfordelingsplanen](stroemfordeling-2026.md) består. [Se produktliste og status](indkoeb-2026.md).
 
