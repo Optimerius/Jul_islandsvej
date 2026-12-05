@@ -1,6 +1,6 @@
 # Indkøbsliste og status 2026
 
-**Opdateret 04.12.2026 efter ejerens seneste beslutning.** Sirius-tabellen viser historiske planpriser; ordreoversigten nedenfor er afstemt mod mails 04.12.2026.
+**Opdateret 05.12.2026 efter ejerens seneste beslutning.** Sirius-tabellen viser historiske planpriser; ordreoversigten nedenfor er afstemt mod mails 04.12.2026.
 
 ## Valgt lysdesign
 
@@ -30,14 +30,14 @@ Tagrendekroge (100 stk.), bindetråd (40 m), strips (150 stk.) og granguirlander
 | Forhandler | Varer | Varer kr. | Fragt kr. | I alt kr. | Status |
 | --- | --- | ---: | ---: | ---: | --- |
 | Sirius | 10 varer jf. lysplan | 1161 | 0 | 1161 | Afsendt 04.12 |
-| CS MEGASTORE | 1 NOUS A6Z | 192 | 45 | 237 | Betalt og afsendt 04.12 |
+| CS MEGASTORE | 1 NOUS A6Z | 192 | 45 | 237 | Betalt; modtaget 05.12 |
 | Birger A. Handel | 30 A2 øskner 305440040; 20 A2 kroge 211033040 | 400 | 68 | 468 | Ordrebekræftet |
 | avXperten | 100 Fischer DuoPower 6x30, ID 137589 | 73 | 38 | 111 | Bestillingskvittering |
 | avXperten | Goobay 5 m Schuko kabel ID 14226; 10 mm clips ID 86964 | 215 | 39 | 254 | Bestillingskvittering |
 | AV-Cables | 1 sort 6-udtags IP44 stikdåse, 3 m | 159 | 49 | 208 | Ordrebekræftet |
 | **Samlet** | | **2200** | **239** | **2439** | |
 
-Dokumenterede ordrebeløb pr. 04.12.2026: 2.439 kr. inkl. fragt (Sirius 1.161; NOUS 237; Birger A. Handel 468; avXperten 111 + 254; AV-Cables 208). Heraf 239 kr. fragt. Rest til budgetloftet er 61 kr. før allerede købte varer med ukendt pris og eventuelle yderligere elindkøb. avXperten har kvitteret for bestillingerne, men endelig ordrebekræftelse afventer. Sirius og NOUS er afsendt; øvrige leverancer ikke bekræftet modtaget.
+Dokumenterede ordrebeløb pr. 04.12.2026: 2.439 kr. inkl. fragt (Sirius 1.161; NOUS 237; Birger A. Handel 468; avXperten 111 + 254; AV-Cables 208). Heraf 239 kr. fragt. Rest til budgetloftet er 61 kr. før allerede købte varer med ukendt pris og eventuelle yderligere elindkøb. avXperten har kvitteret for bestillingerne, men endelig ordrebekræftelse afventer. Sirius er afsendt; NOUS er modtaget 05.12.2026; øvrige leverancer ikke bekræftet modtaget.
 
 To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontrol. Den bestilte seksvejs fordeler er tiltænkt carportens fire transformere, men pasform, IP i samlet tilstand, jord, RCD og gammel kabelrække er ikke godkendt. Beskyttelsesboks er ikke bestilt. Ingen montage eller HA-test er bekræftet.
 
@@ -53,3 +53,5 @@ To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontro
 ## Beslag og næste kontrol
 
 Øskner 4,4 x 40 mm og Fischer DuoPower 6 x 30 mm er bestilt til murværk; åbne kroge er tiltænkt træværk. Kontroller faktisk gevind, underlag og fastgørelse før montage. Kabelclipsenes udendørs egnethed afventer. Ingen yderligere indkøb før kontrol af strømfordelingen.
+
+Mulig forenkling (05.12.2026, ikke godkendt): Brug den bestilte seksvejs fordeler som fælles fordeler efter NOUS, med fire carporttransformere og den eksisterende kabelrækkes fødeprop i femte udtag, hvis placering, rækkevidde, fysisk plads og producentens anvisninger tillader det. Eksisterende kabelrække må ikke tilsluttes før faglig sikkerhedskontrol; jord, IP i samlet tilstand og RCD skal være afklaret. Separat tovejs fordeler købes kun hvis nødvendig.
