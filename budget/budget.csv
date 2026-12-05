@@ -7,7 +7,7 @@ aar,zone,kategori,post,budget_kr,faktisk_kr,status,note
 2026,B,dekoration,Granguirlander,196,,Købt,Køb bekræftet 04.12.2026; thansen var valgt; faktisk pris antal og længde afventer
 2026,B,lys,Sirius Easy-Line 46411 80 LED 7.9m gange 2,158,142.20,Afsendt,En pr. lodret murværksside; egen transformer pr. kæde; ordre 03.12.2026; modtagelse afventer
 2026,B,lys,Sirius Easy-Line 46419 120 LED 11.9m gange 1,89,80.10,Afsendt,Hoveddør udvendigt forløb 5.50m; egen transformer; ordre 03.12.2026; modtagelse afventer
-2026,A+B,styring,NOUS A6Z fælles Zigbee-smart-stik,299,192,Afsendt,1 stk.; faktura 04.12.2026; fragt særskilt; jord og IP uafklaret
+2026,A+B,styring,NOUS A6Z fælles Zigbee-smart-stik,299,192,Modtaget,1 stk.; modtaget 05.12.2026; faktura 04.12.2026; fragt særskilt; jord og IP uafklaret
 2026,A+B,el,Eksisterende forlængerledningsrække,0,,Afventer,Genbrug betinget af sikkerhedskontrol; el-udbedring ikke prissat
 2026,A,montering,Tagrendekroge Silvan 100 stk.,76,,Købt,Faktisk pris ukendt; gammel budgetreserve bevaret; type og afstand skal kontrolleres
 2026,B,montering,Rancho bindetråd og Branford strips,80,,Købt,Rancho 40m og Branford 150 stk.; faktiske priser ukendte; historisk reserve
@@ -19,7 +19,7 @@ aar,zone,kategori,post,budget_kr,faktisk_kr,status,note
 2026,B,montering,Fischer DuoPower 6x30 100 stk.,,73,Bestilt,04.12; endelig bekræftelse afventer
 2026,B,montering,Goobay kabelclips 10mm ID 86964,,26,Bestilt,04.12; endelig bekræftelse og udendørs egnethed afventer
 2026,B,el,Sort 6-vejs fordeler IP44 3m,,159,Ordrebekræftet,04.12; fysisk og elektrisk kontrol afventer
-2026,A+B,el,2-vejs hovedfordeler,,,Afventer,Behov og model ikke afklaret
+2026,A+B,el,2-vejs hovedfordeler,,,Afventer,Afvent fysisk kontrol; seksvejs fordeler kan muligvis erstatte separat hovedfordeler
 2027,D,planter,Levende små juletræer,1350,,Foreløbig,Plantes permanent
 2027,D,lys,Varmhvide lys til træer,600,,Foreløbig,Lavvolt foretrækkes
 2027,C,lys,Eventuel hækbelysning,450,,Foreløbig,Ikke besluttet
