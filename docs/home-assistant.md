@@ -1,6 +1,6 @@
 # Home Assistant
 
-**Status 20.11.2026:** Den tilsluttede Home Assistant har aktiv MQTT og Zigbee2MQTT-enheder, mens ZHA er ignoreret. Dette er kontrolleret; NOUS A6Z er efterfølgende bekræftet bestilt (status opdateret 03.12.2026), men modtagelse, parring og test er ikke bekræftet. [NOUS A6Z har officiel Zigbee2MQTT-understøttelse](https://www.zigbee2mqtt.io/devices/A6Z.html). Ude-rækkevidde og fysisk stiktype skal testes.
+**Status 20.11.2026:** Den tilsluttede Home Assistant har aktiv MQTT og Zigbee2MQTT-enheder, mens ZHA er ignoreret. Dette er kontrolleret; NOUS A6Z er modtaget 05.12.2026; parring og test er ikke bekræftet. [NOUS A6Z har officiel Zigbee2MQTT-understøttelse](https://www.zigbee2mqtt.io/devices/A6Z.html). Ude-rækkevidde og fysisk stiktype skal testes.
 
 ## Valgt styringsprincip for 2026 (23.11.2026)
 
