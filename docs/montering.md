@@ -8,7 +8,7 @@
 - [ ] Gennemgå vægudtag og begge afhængige udtag under udhænget og RCD-beskyttelse.
 - [ ] Undersøg, om egnede udendørs Zigbee-enheder kan nås fra HA.
 - [ ] Vælg **ens varmhvidt** lys, afklar IP-klassifikation og strømforsyningskrav.
-- [ ] Lav placeringstegning af de to fysiske dekorationsområder med ét fælles NOUS A6Z (afsendt, ikke bekræftet parret).
+- [ ] Lav placeringstegning af de to fysiske dekorationsområder med ét fælles NOUS A6Z (modtaget 05.12.2026, ikke bekræftet parret).
 - [x] Placering af overskud fra carportens Connect 46517 afklaret: 1,05-1,10 m langs sidetagrenden.
 - [ ] Montér overskuddet uden afkortning med egnede tagrendekroge.
 - [ ] Kontrollér facadens 10 m tilledning (46700 + 46702) og carportens øvrige 5 m tilledninger.
