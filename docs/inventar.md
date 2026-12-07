@@ -1,6 +1,6 @@
 # Inventar og indkøb
 
-**Status 05.12.2026:** Afstemt mod bestillingsmails og faktura. Bestilt eller afsendt betyder ikke modtaget eller testet.
+**Status 07.12.2026:** Afstemt mod bestillingsmails og faktura. Bestilt eller afsendt betyder ikke modtaget eller testet.
 
 | År | Zone | Udstyr/model | Antal/længde | Status | Købt dato | Faktisk pris | Opbevaringssted | Teststatus |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -44,7 +44,7 @@ Købsstatus føres også i [budget/budget.csv](../budget/budget.csv). Den gamle 
 | CS MEGASTORE | 1 NOUS A6Z | 192 | 45 | 237 | Betalt; modtaget 05.12 |
 | Birger A. Handel | 30 A2 øskner 305440040; 20 A2 kroge 211033040 | 400 | 68 | 468 | Ordrebekræftet |
 | avXperten | 100 Fischer DuoPower 6x30, ID 137589 | 73 | 38 | 111 | Bestillingskvittering |
-| avXperten | Goobay 5 m Schuko kabel ID 14226; 10 mm clips ID 86964 | 215 | 39 | 254 | Bestillingskvittering |
+| avXperten | Goobay 5 m Schuko kabel ID 14226; 10 mm clips ID 86964 | 215 | 39 | 254 | Modtaget 07.12 |
 | AV-Cables | 1 sort 6-udtags IP44 stikdåse, 3 m | 159 | 49 | 208 | Ordrebekræftet |
 | **Samlet** | | **2200** | **239** | **2439** | |
 
