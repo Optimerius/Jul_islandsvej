@@ -14,7 +14,7 @@
 - [ ] Kontrollér facadens 10 m tilledning (46700 + 46702) og carportens øvrige 5 m tilledninger.
 - [x] Guirlander købt 04.12.2026; antal, længder og egnethed kontrolleres før montage.
 
-Købt: tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m), Branford strips (150 stk.). Egnethed og endelige beslag er ikke dermed afklaret. 30 rustfri øskner, 20 åbne kroge og 100 Fischer DuoPower 6 x 30 plugs er bestilt 04.12.2026. Modtagelse og fysisk egnethed afventer.
+Købt: tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m), Branford strips (150 stk.). Egnethed og endelige beslag er ikke dermed afklaret. 30 rustfri øskner og 20 åbne kroge er bestilt 04.12.2026; modtagelse afventer. 100 Fischer DuoPower 6 x 30 plugs er modtaget, bekræftet 08.12.2026. Fysisk egnethed afventer.
 
 Goobay 5 m forlængerledning og 10 mm kabelclips modtaget 07.12.2026; egnethed og montage afventer.
 
