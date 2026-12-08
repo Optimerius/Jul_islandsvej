@@ -1,6 +1,6 @@
 # Indkøbsliste og status 2026
 
-**Opdateret 07.12.2026 efter ejerens seneste beslutning.** Sirius-tabellen viser historiske planpriser; ordreoversigten nedenfor er afstemt mod mails 04.12.2026.
+**Opdateret 08.12.2026 efter ejerens seneste beslutning.** Sirius-tabellen viser historiske planpriser; ordreoversigten nedenfor er afstemt mod mails 04.12.2026.
 
 ## Valgt lysdesign
 
@@ -32,12 +32,12 @@ Tagrendekroge (100 stk.), bindetråd (40 m), strips (150 stk.) og granguirlander
 | Sirius | 10 varer jf. lysplan | 1161 | 0 | 1161 | Afsendt 04.12 |
 | CS MEGASTORE | 1 NOUS A6Z | 192 | 45 | 237 | Betalt; modtaget 05.12 |
 | Birger A. Handel | 30 A2 øskner 305440040; 20 A2 kroge 211033040 | 400 | 68 | 468 | Ordrebekræftet |
-| avXperten | 100 Fischer DuoPower 6x30, ID 137589 | 73 | 38 | 111 | Bestillingskvittering |
+| avXperten | 100 Fischer DuoPower 6x30, ID 137589 | 73 | 38 | 111 | Modtaget, bekræftet 08.12 |
 | avXperten | Goobay 5 m Schuko kabel ID 14226; 10 mm clips ID 86964 | 215 | 39 | 254 | Modtaget 07.12 |
 | AV-Cables | 1 sort 6-udtags IP44 stikdåse, 3 m | 159 | 49 | 208 | Ordrebekræftet |
 | **Samlet** | | **2200** | **239** | **2439** | |
 
-Dokumenterede ordrebeløb pr. 04.12.2026: 2.439 kr. inkl. fragt (Sirius 1.161; NOUS 237; Birger A. Handel 468; avXperten 111 + 254; AV-Cables 208). Heraf 239 kr. fragt. Rest til budgetloftet er 61 kr. før allerede købte varer med ukendt pris og eventuelle yderligere elindkøb. avXperten-bestillingen med kabel og clips er modtaget; plugs afventer fortsat bekræftet modtagelse. Sirius er afsendt; NOUS er modtaget 05.12.2026; Goobay 5 m kabel og kabelclips er modtaget 07.12.2026; øvrige leverancer ikke bekræftet modtaget.
+Dokumenterede ordrebeløb pr. 04.12.2026: 2.439 kr. inkl. fragt (Sirius 1.161; NOUS 237; Birger A. Handel 468; avXperten 111 + 254; AV-Cables 208). Heraf 239 kr. fragt. Rest til budgetloftet er 61 kr. før allerede købte varer med ukendt pris og eventuelle yderligere elindkøb. Begge avXperten-bestillinger er modtaget; plugs er bekræftet modtaget af ejer 08.12.2026. Sirius er afsendt; NOUS er modtaget 05.12.2026; Goobay 5 m kabel og kabelclips er modtaget 07.12.2026; øvrige leverancer ikke bekræftet modtaget.
 
 To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontrol. Den bestilte seksvejs fordeler er tiltænkt carportens fire transformere, men pasform, IP i samlet tilstand, jord, RCD og gammel kabelrække er ikke godkendt. Beskyttelsesboks er ikke bestilt. Ingen montage eller HA-test er bekræftet.
 
