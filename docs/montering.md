@@ -18,6 +18,8 @@ Købt: tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m), Branford stri
 
 Goobay 5 m forlængerledning og 10 mm kabelclips modtaget 07.12.2026; egnethed og montage afventer.
 
+Sirius-leverancen modtaget 08.12.2026; kontrol af alle 10 varer og funktion afventer.
+
 ## Test og opsætning
 
 - [ ] Pak alle kæder ud, læg dem på jorden og test hele længden.
