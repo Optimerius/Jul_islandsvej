@@ -1,6 +1,6 @@
 # Inventar og indkøb
 
-**Status 07.12.2026:** Afstemt mod bestillingsmails og faktura. Bestilt eller afsendt betyder ikke modtaget eller testet.
+**Status 08.12.2026:** Afstemt mod bestillingsmails og faktura. Bestilt eller afsendt betyder ikke modtaget eller testet.
 
 | År | Zone | Udstyr/model | Antal/længde | Status | Købt dato | Faktisk pris | Opbevaringssted | Teststatus |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -13,7 +13,7 @@
 
 - Sirius: 10 varer bestilt 03.12.2026, samlet 1.161 kr. inkl. fragt; modtagelse og test afventer. Se [indkøbslisten](indkoeb-2026.md).
 - Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet.
-- Rustfri skrueøjer, skruekroge og plugs er nu bestilt 04.12.2026. Begge lodrette sider er murværk; kun øverst er træ.
+- Rustfri skrueøjer og skruekroge er bestilt 04.12.2026; plugs er modtaget, bekræftet 08.12.2026. Begge lodrette sider er murværk; kun øverst er træ.
 - Kabler og strømfordeling afventer sikkerhedskontrol. Ingen montering eller HA-integration er bekræftet udført.
 
 For hvert køb registreres:
@@ -43,7 +43,7 @@ Købsstatus føres også i [budget/budget.csv](../budget/budget.csv). Den gamle 
 | Sirius | 10 varer jf. lysplan | 1161 | 0 | 1161 | Afsendt 04.12 |
 | CS MEGASTORE | 1 NOUS A6Z | 192 | 45 | 237 | Betalt; modtaget 05.12 |
 | Birger A. Handel | 30 A2 øskner 305440040; 20 A2 kroge 211033040 | 400 | 68 | 468 | Ordrebekræftet |
-| avXperten | 100 Fischer DuoPower 6x30, ID 137589 | 73 | 38 | 111 | Bestillingskvittering |
+| avXperten | 100 Fischer DuoPower 6x30, ID 137589 | 73 | 38 | 111 | Modtaget, bekræftet 08.12 |
 | avXperten | Goobay 5 m Schuko kabel ID 14226; 10 mm clips ID 86964 | 215 | 39 | 254 | Modtaget 07.12 |
 | AV-Cables | 1 sort 6-udtags IP44 stikdåse, 3 m | 159 | 49 | 208 | Ordrebekræftet |
 | **Samlet** | | **2200** | **239** | **2439** | |
