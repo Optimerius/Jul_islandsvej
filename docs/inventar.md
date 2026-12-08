@@ -11,7 +11,7 @@
 
 ## Øvrigt inventar og åbne punkter
 
-- Sirius: 10 varer bestilt 03.12.2026, samlet 1.161 kr. inkl. fragt; modtagelse og test afventer. Se [indkøbslisten](indkoeb-2026.md).
+- Sirius: 10 varer bestilt 03.12.2026, samlet 1.161 kr. inkl. fragt; modtaget 08.12.2026; antal og test afventer. Se [indkøbslisten](indkoeb-2026.md).
 - Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet.
 - Rustfri skrueøjer og skruekroge er bestilt 04.12.2026; plugs er modtaget, bekræftet 08.12.2026. Begge lodrette sider er murværk; kun øverst er træ.
 - Kabler og strømfordeling afventer sikkerhedskontrol. Ingen montering eller HA-integration er bekræftet udført.
@@ -29,18 +29,18 @@ Købsstatus føres også i [budget/budget.csv](../budget/budget.csv). Den gamle 
 
 | Model | Antal | Faktisk ordrebeløb kr. | Status |
 | --- | ---: | ---: | --- |
-| 46517 | 4 | 716,40 | Afsendt |
-| 46700 | 2 | 178,20 | Afsendt |
-| 46702 | 1 | 44,10 | Afsendt |
-| 46411 | 2 | 142,20 | Afsendt |
-| 46419 | 1 | 80,10 | Afsendt |
-| I alt inkl. fragt | 10 | 1.161,00 | Modtagelse afventer |
+| 46517 | 4 | 716,40 | Modtaget 08.12 |
+| 46700 | 2 | 178,20 | Modtaget 08.12 |
+| 46702 | 1 | 44,10 | Modtaget 08.12 |
+| 46411 | 2 | 142,20 | Modtaget 08.12 |
+| 46419 | 1 | 80,10 | Modtaget 08.12 |
+| I alt inkl. fragt | 10 | 1.161,00 | Modtaget 08.12; antal og funktion afventer kontrol |
 
 ## Ordreoversigt 04.12.2026
 
 | Forhandler | Varer | Varer kr. | Fragt kr. | I alt kr. | Status |
 | --- | --- | ---: | ---: | ---: | --- |
-| Sirius | 10 varer jf. lysplan | 1161 | 0 | 1161 | Afsendt 04.12 |
+| Sirius | 10 varer jf. lysplan | 1161 | 0 | 1161 | Modtaget 08.12 |
 | CS MEGASTORE | 1 NOUS A6Z | 192 | 45 | 237 | Betalt; modtaget 05.12 |
 | Birger A. Handel | 30 A2 øskner 305440040; 20 A2 kroge 211033040 | 400 | 68 | 468 | Ordrebekræftet |
 | avXperten | 100 Fischer DuoPower 6x30, ID 137589 | 73 | 38 | 111 | Modtaget, bekræftet 08.12 |
