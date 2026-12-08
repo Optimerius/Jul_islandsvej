@@ -1,6 +1,6 @@
 # Strømfordeling og kabelplan, julelys 2026
 
-**Opdateret 07.12.2026:** Sirius er afsendt; NOUS A6Z er modtaget. To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontrol. Den bestilte seksvejs fordeler er tiltænkt carportens fire transformere, men pasform, IP i samlet tilstand, jord, RCD og gammel kabelrække er ikke godkendt. Beskyttelsesboks er ikke bestilt. Ingen montage eller HA-test er bekræftet. Goobay 5 m Schuko kabel og 10 mm clips er modtaget 07.12.2026. Købsstatus er adskilt fra sikkerhedsgodkendelse.
+**Opdateret 08.12.2026:** Sirius er modtaget 08.12.2026; NOUS A6Z er modtaget. To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontrol. Den bestilte seksvejs fordeler er tiltænkt carportens fire transformere, men pasform, IP i samlet tilstand, jord, RCD og gammel kabelrække er ikke godkendt. Beskyttelsesboks er ikke bestilt. Ingen montage eller HA-test er bekræftet. Goobay 5 m Schuko kabel og 10 mm clips er modtaget 07.12.2026. Købsstatus er adskilt fra sikkerhedsgodkendelse.
 
 **Status: fælles tænd/sluk med ét smart-stik er valgt som design 23.11.2026, betinget af sikkerhedskontrol. Den gamle kabelføring er IKKE godkendt til brug endnu.**
 Udtag og kabler er vurderet ud fra fotos, ikke fysisk/el-teknisk inspiceret. Offentligt repository: ingen præcis placering, ledningsdiagram over husets faste installation eller personfølsomme oplysninger.
@@ -160,7 +160,7 @@ Links:
 - [ ] Godkend sikker placering, varmeforhold, ophæng og evt. kabelboksens pakninger.
 - [ ] Revider budget og produktliste, når kabelbehov er kendt.
 
-**NOUS A6Z er modtaget 05.12.2026; Sirius er afsendt. Seksvejs fordeler er bestilt og 5 m kabel modtaget; hovedfordeler og boks er ikke bestilt. Ingen installation eller sikkerhedsgodkendelse er bekræftet udført.**
+**NOUS A6Z er modtaget 05.12.2026; Sirius er modtaget 08.12.2026. Seksvejs fordeler er bestilt og 5 m kabel modtaget; hovedfordeler og boks er ikke bestilt. Ingen installation eller sikkerhedsgodkendelse er bekræftet udført.**
 
 ## Kontrol af eksisterende IKEA-smart-stik, 23.11.2026
 
