@@ -1,12 +1,12 @@
 aar,zone,kategori,post,budget_kr,faktisk_kr,status,note
-2026,A,lys,Sirius Easy-Line Connect Istapper 46517 5m gange 3,597,537.30,Afsendt,15m tagrende og 600 LED; ordre 03.12.2026; modtagelse afventer
-2026,A,styring,Sirius Easy-Line Connect startpakke 46700,99,89.10,Afsendt,Egen forsyning til tagrende; ordre 03.12.2026; modtagelse afventer
-2026,A,el,Sirius Easy-Line Connect forlaenger 46702 5m,49,44.10,Afsendt,Facade samlet 10m tilledning; ordre 03.12.2026; modtagelse afventer
-2026,B,lys,Sirius Easy-Line Connect Istapper 46517 5m gange 1,199,179.10,Afsendt,Carport 3.90-3.95m; 1.05-1.10m overskud langs sidetagrenden uden afkortning; ordre 03.12.2026; modtagelse afventer
-2026,B,styring,Sirius Easy-Line Connect startpakke 46700,99,89.10,Afsendt,Egen forsyning til carportforkant; ordre 03.12.2026; modtagelse afventer
+2026,A,lys,Sirius Easy-Line Connect Istapper 46517 5m gange 3,597,537.30,Modtaget,15m tagrende og 600 LED; ordre 03.12.2026; modtaget 08.12.2026; antal og funktion afventer kontrol
+2026,A,styring,Sirius Easy-Line Connect startpakke 46700,99,89.10,Modtaget,Egen forsyning til tagrende; ordre 03.12.2026; modtaget 08.12.2026; antal og funktion afventer kontrol
+2026,A,el,Sirius Easy-Line Connect forlaenger 46702 5m,49,44.10,Modtaget,Facade samlet 10m tilledning; ordre 03.12.2026; modtaget 08.12.2026; antal og funktion afventer kontrol
+2026,B,lys,Sirius Easy-Line Connect Istapper 46517 5m gange 1,199,179.10,Modtaget,Carport 3.90-3.95m; 1.05-1.10m overskud langs sidetagrenden uden afkortning; ordre 03.12.2026; modtaget 08.12.2026; antal og funktion afventer kontrol
+2026,B,styring,Sirius Easy-Line Connect startpakke 46700,99,89.10,Modtaget,Egen forsyning til carportforkant; ordre 03.12.2026; modtaget 08.12.2026; antal og funktion afventer kontrol
 2026,B,dekoration,Granguirlander,196,,Købt,Køb bekræftet 04.12.2026; thansen var valgt; faktisk pris antal og længde afventer
-2026,B,lys,Sirius Easy-Line 46411 80 LED 7.9m gange 2,158,142.20,Afsendt,En pr. lodret murværksside; egen transformer pr. kæde; ordre 03.12.2026; modtagelse afventer
-2026,B,lys,Sirius Easy-Line 46419 120 LED 11.9m gange 1,89,80.10,Afsendt,Hoveddør udvendigt forløb 5.50m; egen transformer; ordre 03.12.2026; modtagelse afventer
+2026,B,lys,Sirius Easy-Line 46411 80 LED 7.9m gange 2,158,142.20,Modtaget,En pr. lodret murværksside; egen transformer pr. kæde; ordre 03.12.2026; modtaget 08.12.2026; antal og funktion afventer kontrol
+2026,B,lys,Sirius Easy-Line 46419 120 LED 11.9m gange 1,89,80.10,Modtaget,Hoveddør udvendigt forløb 5.50m; egen transformer; ordre 03.12.2026; modtaget 08.12.2026; antal og funktion afventer kontrol
 2026,A+B,styring,NOUS A6Z fælles Zigbee-smart-stik,299,192,Modtaget,1 stk.; modtaget 05.12.2026; faktura 04.12.2026; fragt særskilt; jord og IP uafklaret
 2026,A+B,el,Eksisterende forlængerledningsrække,0,,Afventer,Genbrug betinget af sikkerhedskontrol; el-udbedring ikke prissat
 2026,A,montering,Tagrendekroge Silvan 100 stk.,76,,Købt,Faktisk pris ukendt; gammel budgetreserve bevaret; type og afstand skal kontrolleres
