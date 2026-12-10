@@ -29,7 +29,7 @@ Ejeren bekræfter, at kameraet får strøm fra LAN/PoE og ikke via kabelrækken.
 - Guirlander købt; længdefordeling og pris afventer.
 - Rustfri murbeslag/plugs til begge lodrette sider og træbeslag kun øverst; endelige antal og pris.
 - Eksisterende kabelrækkes sikkerhed, jord/Type K/Schuko, RCD/HPFI, IP med stik samlet, tilstand og fælles fødepunkt.
-- Zigbee2MQTT-parring, udendørs rækkevidde og automatisk genstart af alle lysforløb.
+- Automatisk genstart af alle lysforløb; Zigbee2MQTT-parring og udendørs rækkevidde bekræftet 10.12.2026.
 - Antal/arter/placering af levende træer fra 2027, bl.a. hensyn til fuldvoksen størrelse.
 - Om hæklys i 2027 og lys ved egen flisekant i 2028 faktisk ønskes.
 - Om tidspunkt for HA-slukning skal være kl. 23 eller tidligere.
@@ -68,3 +68,7 @@ Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler.
 NOUS A6Z modtaget ifølge ejer. Parring og installation afventer.
 
 Mulig forenkling (05.12.2026, ikke godkendt): Brug den bestilte seksvejs fordeler som fælles fordeler efter NOUS, med fire carporttransformere og den eksisterende kabelrækkes fødeprop i femte udtag, hvis placering, rækkevidde, fysisk plads og producentens anvisninger tillader det. Eksisterende kabelrække må ikke tilsluttes før faglig sikkerhedskontrol; jord, IP i samlet tilstand og RCD skal være afklaret. Separat tovejs fordeler købes kun hvis nødvendig.
+
+## Kontrol 10.12.2026
+
+Status 10.12.2026 ifølge ejer: NOUS A6Z er parret med Zigbee2MQTT, udendørs rækkevidde er tilfredsstillende, og transformerne passer fysisk i den modtagne seksvejs fordeler. Endeligt entity-id, automationsintegration, plads og rækkevidde for den gamle kabelrækkes fødeprop samt jord, IP i samlet tilstand og RCD afventer. Ingen el-sikkerhedsgodkendelse følger af pasformstesten.
