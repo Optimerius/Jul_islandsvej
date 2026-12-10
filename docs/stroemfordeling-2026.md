@@ -1,6 +1,6 @@
 # Strømfordeling og kabelplan, julelys 2026
 
-**Opdateret 08.12.2026:** Sirius er modtaget 08.12.2026; NOUS A6Z er modtaget. To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontrol. Den bestilte seksvejs fordeler er tiltænkt carportens fire transformere, men pasform, IP i samlet tilstand, jord, RCD og gammel kabelrække er ikke godkendt. Beskyttelsesboks er ikke bestilt. Ingen montage eller HA-test er bekræftet. Goobay 5 m Schuko kabel og 10 mm clips er modtaget 07.12.2026. Købsstatus er adskilt fra sikkerhedsgodkendelse.
+**Opdateret 10.12.2026:** Sirius er modtaget 08.12.2026; NOUS A6Z er modtaget. To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontrol. Den bestilte seksvejs fordeler er tiltænkt carportens fire transformere, men transformernes fysiske pasform er bekræftet; IP i samlet tilstand, jord, RCD og gammel kabelrække er ikke godkendt. Beskyttelsesboks er ikke bestilt. Endelig montage og HA-automationstest afventer. Goobay 5 m Schuko kabel og 10 mm clips er modtaget 07.12.2026. Købsstatus er adskilt fra sikkerhedsgodkendelse.
 
 **Status: fælles tænd/sluk med ét smart-stik er valgt som design 23.11.2026, betinget af sikkerhedskontrol. Den gamle kabelføring er IKKE godkendt til brug endnu.**
 Udtag og kabler er vurderet ud fra fotos, ikke fysisk/el-teknisk inspiceret. Offentligt repository: ingen præcis placering, ledningsdiagram over husets faste installation eller personfølsomme oplysninger.
@@ -50,7 +50,7 @@ Konsekvens: Én HA-enhed styrer alt samtidig. Zonerne A og B er stadig **fysiske
 - Sikkerhedsstyrelsen, overførsel af jord mellem danske udtag og sidejord: https://www.sik.dk/privat/gor-det-sikkert/el/brug-elprodukter-sikkert/hvilke-elprodukter-ma-du-selv-slutte-eller-koble
 - NOUS A6Z Zigbee2MQTT: https://www.zigbee2mqtt.io/devices/A6Z.html
 
-**Status: Eksisterende strømfordeling er ikke godkendt til brug; seksvejs fordeler er bestilt og 5 m kabel modtaget, men ikke godkendt til brug. NOUS A6Z er modtaget, men ingen verificering af eksisterende elanlægs sikkerhed er foretaget af elektriker.**
+**Status: Eksisterende strømfordeling er ikke godkendt til brug; seksvejs fordeler og 5 m kabel er modtaget, men ikke godkendt til brug. NOUS A6Z er modtaget, men ingen verificering af eksisterende elanlægs sikkerhed er foretaget af elektriker.**
 
 
 ## Alternativ/fallback: 2 separate HA-zoner (tidligere dispositionsplan)
@@ -155,12 +155,12 @@ Links:
 
 - [ ] Et billede af **selve hvert udendørs strømudtag**, så stiktype, klaplåg og plads kan vurderes.
 - [ ] Mål kabelføringsveje fra det foreslåede samlepunkt til hver kædes start (fem ruter ovenfor).
-- [ ] Prøv fire transformer-stik i valgt fysisk stikdåse med låg.
+- [x] Transformerne passer fysisk i valgt stikdåse (ejer 10.12); låg og samlet IP-beskyttelse afventer kontrol.
 - [ ] Bekræft korrekt jordforbindelse og IP med alting samlet.
 - [ ] Godkend sikker placering, varmeforhold, ophæng og evt. kabelboksens pakninger.
 - [ ] Revider budget og produktliste, når kabelbehov er kendt.
 
-**NOUS A6Z er modtaget 05.12.2026; Sirius er modtaget 08.12.2026. Seksvejs fordeler er bestilt og 5 m kabel modtaget; hovedfordeler og boks er ikke bestilt. Ingen installation eller sikkerhedsgodkendelse er bekræftet udført.**
+**NOUS A6Z er modtaget 05.12.2026; Sirius er modtaget 08.12.2026. Seksvejs fordeler og 5 m kabel er modtaget; hovedfordeler og boks er ikke bestilt. Ingen installation eller sikkerhedsgodkendelse er bekræftet udført.**
 
 ## Kontrol af eksisterende IKEA-smart-stik, 23.11.2026
 
@@ -181,3 +181,7 @@ AV-Cables: sort 6-udtags IP44, 3 m, 159 kr. + 49 kr. fragt. Til carporten beting
 ## Mulig forenkling
 
 Mulig forenkling (05.12.2026, ikke godkendt): Brug den bestilte seksvejs fordeler som fælles fordeler efter NOUS, med fire carporttransformere og den eksisterende kabelrækkes fødeprop i femte udtag, hvis placering, rækkevidde, fysisk plads og producentens anvisninger tillader det. Eksisterende kabelrække må ikke tilsluttes før faglig sikkerhedskontrol; jord, IP i samlet tilstand og RCD skal være afklaret. Separat tovejs fordeler købes kun hvis nødvendig.
+
+## Kontrol 10.12.2026
+
+Status 10.12.2026 ifølge ejer: NOUS A6Z er parret med Zigbee2MQTT, udendørs rækkevidde er tilfredsstillende, og transformerne passer fysisk i den modtagne seksvejs fordeler. Endeligt entity-id, automationsintegration, plads og rækkevidde for den gamle kabelrækkes fødeprop samt jord, IP i samlet tilstand og RCD afventer. Ingen el-sikkerhedsgodkendelse følger af pasformstesten.
