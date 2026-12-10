@@ -8,7 +8,7 @@
 - [ ] Gennemgå vægudtag og begge afhængige udtag under udhænget og RCD-beskyttelse.
 - [ ] Undersøg, om egnede udendørs Zigbee-enheder kan nås fra HA.
 - [ ] Vælg **ens varmhvidt** lys, afklar IP-klassifikation og strømforsyningskrav.
-- [ ] Lav placeringstegning af de to fysiske dekorationsområder med ét fælles NOUS A6Z (modtaget 05.12.2026, ikke bekræftet parret).
+- [ ] Lav placeringstegning af de to fysiske dekorationsområder med ét fælles NOUS A6Z (modtaget 05.12.2026, parret og rækkevidde OK 10.12.2026).
 - [x] Placering af overskud fra carportens Connect 46517 afklaret: 1,05-1,10 m langs sidetagrenden.
 - [ ] Montér overskuddet uden afkortning med egnede tagrendekroge.
 - [ ] Kontrollér facadens 10 m tilledning (46700 + 46702) og carportens øvrige 5 m tilledninger.
@@ -46,3 +46,7 @@ Sirius-leverancen modtaget 08.12.2026; kontrol af alle 10 varer og funktion afve
 ## Sæsonreview
 
 Spørg: Ser de to zoner balancerede ud? Var montering realistisk? Fungerede strøm og HA stabilt? Skal næste års levende træer placeres anderledes end først tænkt? Opdatér [beslutninger](beslutninger.md) og relevante Issues.
+
+## Kontrol 10.12.2026
+
+Status 10.12.2026 ifølge ejer: NOUS A6Z er parret med Zigbee2MQTT, udendørs rækkevidde er tilfredsstillende, og transformerne passer fysisk i den modtagne seksvejs fordeler. Endeligt entity-id, automationsintegration, plads og rækkevidde for den gamle kabelrækkes fødeprop samt jord, IP i samlet tilstand og RCD afventer. Ingen el-sikkerhedsgodkendelse følger af pasformstesten.
