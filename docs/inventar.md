@@ -7,7 +7,7 @@
 | 2026 | A | Tagrendekroge, Silvan | 100 stk. | Købt | Ikke oplyst | | Ikke oplyst | Ikke dokumenteret |
 | 2026 | B | Rancho bindetråd | 40 m | Købt | Ikke oplyst | | Ikke oplyst | Ikke dokumenteret |
 | 2026 | B | Branford strips | 150 stk. | Købt | Ikke oplyst | | Ikke oplyst | Ikke dokumenteret |
-| 2026 | A+B | NOUS A6Z | 1 stk. | Modtaget 05.12.2026 | Faktura 04.12.2026 | 192 kr. ekskl. fragt | Ikke oplyst | Parring/rækkevidde og el-egnethed afventer |
+| 2026 | A+B | NOUS A6Z | 1 stk. | Modtaget 05.12.2026 | Faktura 04.12.2026 | 192 kr. ekskl. fragt | Ikke oplyst | Parring og rækkevidde OK 10.12; el-egnethed afventer |
 
 ## Øvrigt inventar og åbne punkter
 
@@ -48,4 +48,8 @@ Købsstatus føres også i [budget/budget.csv](../budget/budget.csv). Den gamle 
 | AV-Cables | 1 sort 6-udtags IP44 stikdåse, 3 m | 159 | 49 | 208 | Ordrebekræftet |
 | **Samlet** | | **2200** | **239** | **2439** | |
 
-To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontrol. Den bestilte seksvejs fordeler er tiltænkt carportens fire transformere, men pasform, IP i samlet tilstand, jord, RCD og gammel kabelrække er ikke godkendt. Beskyttelsesboks er ikke bestilt. Ingen montage eller HA-test er bekræftet.
+To-vejs hovedfordeler er ikke bestilt; behov og model afklares ved fysisk kontrol. Den bestilte seksvejs fordeler er tiltænkt carportens fire transformere, men transformernes fysiske pasform er bekræftet; IP i samlet tilstand, jord, RCD og gammel kabelrække er ikke godkendt. Beskyttelsesboks er ikke bestilt. Endelig montage og HA-automationstest afventer.
+
+## Kontrol 10.12.2026
+
+Status 10.12.2026 ifølge ejer: NOUS A6Z er parret med Zigbee2MQTT, udendørs rækkevidde er tilfredsstillende, og transformerne passer fysisk i den modtagne seksvejs fordeler. Endeligt entity-id, automationsintegration, plads og rækkevidde for den gamle kabelrækkes fødeprop samt jord, IP i samlet tilstand og RCD afventer. Ingen el-sikkerhedsgodkendelse følger af pasformstesten.
