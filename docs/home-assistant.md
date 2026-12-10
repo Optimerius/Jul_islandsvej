@@ -1,6 +1,6 @@
 # Home Assistant
 
-**Status 20.11.2026:** Den tilsluttede Home Assistant har aktiv MQTT og Zigbee2MQTT-enheder, mens ZHA er ignoreret. Dette er kontrolleret; NOUS A6Z er modtaget 05.12.2026; parring og test er ikke bekræftet. [NOUS A6Z har officiel Zigbee2MQTT-understøttelse](https://www.zigbee2mqtt.io/devices/A6Z.html). Ude-rækkevidde og fysisk stiktype skal testes.
+**Status 20.11.2026:** Den tilsluttede Home Assistant har aktiv MQTT og Zigbee2MQTT-enheder, mens ZHA er ignoreret. Dette er kontrolleret; NOUS A6Z er modtaget 05.12.2026; parring og udendørs rækkevidde er bekræftet 10.12.2026; øvrig test afventer. [NOUS A6Z har officiel Zigbee2MQTT-understøttelse](https://www.zigbee2mqtt.io/devices/A6Z.html). Udendørs rækkevidde er bekræftet; fysisk stiktype og elsikkerhed afventer.
 
 ## Valgt styringsprincip for 2026 (23.11.2026)
 
@@ -68,3 +68,7 @@ Valgt design fastholdes: **ét udendørsgodkendt Zigbee-stik** foran sikkerhedsk
 Producentens kilder:
 - https://www.ikea.com/dk/da/manuals/tretakt-stikprop-smart__AA-2396101-2-2.pdf (dansk side 17-18)
 - https://www.ikea.com/dk/da/p/tretakt-stikprop-smart-80540349/
+
+## Kontrol 10.12.2026
+
+Status 10.12.2026 ifølge ejer: NOUS A6Z er parret med Zigbee2MQTT, udendørs rækkevidde er tilfredsstillende, og transformerne passer fysisk i den modtagne seksvejs fordeler. Endeligt entity-id, automationsintegration, plads og rækkevidde for den gamle kabelrækkes fødeprop samt jord, IP i samlet tilstand og RCD afventer. Ingen el-sikkerhedsgodkendelse følger af pasformstesten.
