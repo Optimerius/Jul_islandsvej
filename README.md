@@ -2,7 +2,9 @@
 
 Et flerårigt projekt for julebelysning af hus, carport og have, styret via Home Assistant (HA).
 
-**Status pr. 10. december 2026:** Ens istapper er valgt på tagrende og carportforkant. Tagrenden på 15,00 m får 3 x 5 m **Sirius Easy-Line Connect Istapper 46517** (600 LED). Carportforkanten på 3,90-3,95 m får 1 x samme 5 m **46517** (200 LED). Der bruges **to startpakker 46700**, én til hver placering. Carportens **1,05-1,10 m overskud føres rundt om hjørnet langs sidetagrenden** efter ejerens bekræftelse; ingen afkortning. Fastgørelse kontrolleres ved montage. Begge lodrette carportsider er **murværk** (venstre 2,80 m, højre 2,20 m); **kun øverst er der træ**, og der er ingen stolper. Hoveddørens udvendige monteringsforløb er **5,50 m**. Hver lodret side får sin egen **46411, 7,9 m/80 LED**; hoveddøren får **46419, 11,9 m/120 LED**. Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet.
+**Sæsonstatus 12. december 2026: 2026-etapen er afsluttet, bekræftet af ejeren.** To reklamationer følges op særskilt og genåbner ikke opsætningsprojektet. De næste års etaper er uændrede.
+
+**Historisk status pr. 10. december 2026 (før afslutning):** Ens istapper er valgt på tagrende og carportforkant. Tagrenden på 15,00 m får 3 x 5 m **Sirius Easy-Line Connect Istapper 46517** (600 LED). Carportforkanten på 3,90-3,95 m får 1 x samme 5 m **46517** (200 LED). Der bruges **to startpakker 46700**, én til hver placering. Carportens **1,05-1,10 m overskud føres rundt om hjørnet langs sidetagrenden** efter ejerens bekræftelse; ingen afkortning. Fastgørelse kontrolleres ved montage. Begge lodrette carportsider er **murværk** (venstre 2,80 m, højre 2,20 m); **kun øverst er der træ**, og der er ingen stolper. Hoveddørens udvendige monteringsforløb er **5,50 m**. Hver lodret side får sin egen **46411, 7,9 m/80 LED**; hoveddøren får **46419, 11,9 m/120 LED**. Granguirlander er bekræftet købt 04.12.2026; thansen var valgt som forhandler. Antal, varenummer, længde og faktisk pris er endnu ikke bekræftet.
 
 Tagrendekroge (100 stk., Silvan), Rancho bindetråd (40 m), Branford strips (150 stk.) og granguirlander er købt; priser afventer. Alle seks resterende produkter fra seneste indkøbsliste er bestilt: 30 skrueøjer, 20 skruekroge, 100 plugs, 5 m kabel, kabelclips og seksvejs fordeler.
 
@@ -20,7 +22,7 @@ Et imponerende, men roligt og sammenhængende udtryk med **kun varmt hvidt lys**
 
 | År | Fokus | Budget | Status |
 | --- | --- | ---: | --- |
-| **2026** | Istaplys langs facadens tagrende samt lys på carportens forkant, granguirlander og hoveddør | **2.500 kr.** | Planlagt |
+| **2026** | Istaplys langs facadens tagrende samt lys på carportens forkant, granguirlander og hoveddør | **2.500 kr.** | Afsluttet |
 | **2027** | **Rigtige små juletræer plantes** og får belysning; mulig lys i hækken | **3.500 kr.** | Foreløbig |
 | **2028** | Vinduesstjerner og eventuelt flytbar belysning langs **egen flisekant, ikke fortovet** | **2.000 kr.** | Foreløbig |
 | **2029** | Justeringer, reparationer og ekstra dekorationer efter erfaringer | **1.000 kr.** | Foreløbig |
@@ -48,9 +50,9 @@ Der er ét selvstændigt udendørs vægudtag ved indgangen, og to udtag under ta
 - [Beslutninger og åbne spørgsmål](docs/beslutninger.md)
 - [Udstyr og køb](docs/inventar.md)
 
-## Aktive opgaver
+## Sæsonopgaver og historik
 
-**2026, i udførelsesrækkefølge:** [01 Opmåling](https://github.com/Optimerius/Jul_islandsvej/issues/1), [02 Strøm og Zigbee](https://github.com/Optimerius/Jul_islandsvej/issues/2), [03 Lyskæder/guirlander](https://github.com/Optimerius/Jul_islandsvej/issues/3), [04 Smart-stik og kabler](https://github.com/Optimerius/Jul_islandsvej/issues/4), [05 Facademontage](https://github.com/Optimerius/Jul_islandsvej/issues/5), [06 Carportmontage](https://github.com/Optimerius/Jul_islandsvej/issues/6), [07 HA-automatisering](https://github.com/Optimerius/Jul_islandsvej/issues/7), [08 Godkendelse og sæsonreview](https://github.com/Optimerius/Jul_islandsvej/issues/8).
+**2026, i oprindelig udførelsesrækkefølge (afsluttet etape):** [01 Opmåling](https://github.com/Optimerius/Jul_islandsvej/issues/1), [02 Strøm og Zigbee](https://github.com/Optimerius/Jul_islandsvej/issues/2), [03 Lyskæder/guirlander](https://github.com/Optimerius/Jul_islandsvej/issues/3), [04 Smart-stik og kabler](https://github.com/Optimerius/Jul_islandsvej/issues/4), [05 Facademontage](https://github.com/Optimerius/Jul_islandsvej/issues/5), [06 Carportmontage](https://github.com/Optimerius/Jul_islandsvej/issues/6), [07 HA-automatisering](https://github.com/Optimerius/Jul_islandsvej/issues/7), [08 Godkendelse og sæsonreview](https://github.com/Optimerius/Jul_islandsvej/issues/8).
 
 **Senere etaper:** [2027 Træplantning](https://github.com/Optimerius/Jul_islandsvej/issues/9), [2027 Trælys og evt. hæk](https://github.com/Optimerius/Jul_islandsvej/issues/10), [2028 Vinduer og evt. flisekant](https://github.com/Optimerius/Jul_islandsvej/issues/11), [2029 Finish](https://github.com/Optimerius/Jul_islandsvej/issues/12).
 
